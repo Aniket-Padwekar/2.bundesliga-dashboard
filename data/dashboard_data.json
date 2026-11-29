@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-11-28T12:35:26.725051+00:00",
+  "generated_at": "2026-11-29T12:48:24.803581+00:00",
   "current_season": "2026/27",
   "model_version": "v2",
   "n_simulations": 10000,
-  "league_avg_goals": 1.482,
+  "league_avg_goals": 1.481,
   "games_played_max": 13,
-  "games_remaining": 196,
+  "games_remaining": 192,
   "predicted_table": [
     {
       "team": "Hertha BSC",
-      "current_points": 34,
-      "current_gd": 20,
-      "current_gf": 29,
+      "current_points": 37,
+      "current_gd": 24,
+      "current_gf": 33,
       "current_ga": 9,
-      "matches_played": 12,
-      "wins": 11,
+      "matches_played": 13,
+      "wins": 12,
       "draws": 1,
       "losses": 0,
-      "avg_projected_position": 1.29,
-      "promotion_probability": 0.9446,
-      "champion_probability": 0.7898,
-      "playoff_probability": 0.0384,
+      "avg_projected_position": 1.18,
+      "promotion_probability": 0.9714,
+      "champion_probability": 0.8573,
+      "playoff_probability": 0.0222,
       "position_distribution": [
-        0.7898,
-        0.1548,
-        0.0384,
-        0.012,
-        0.0036,
-        0.0012,
-        0.0001,
-        0.0001,
+        0.8573,
+        0.1141,
+        0.0222,
+        0.0047,
+        0.0015,
+        0.0002,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -42,15 +42,15 @@
         0.0
       ],
       "projected_points": {
-        "mean": 71.2,
-        "p10": 63,
-        "p50": 71,
-        "p90": 79
+        "mean": 73.2,
+        "p10": 65,
+        "p50": 73,
+        "p90": 81
       },
-      "elo_rating": 1600.9,
+      "elo_rating": 1605.8,
       "elo_start_of_season": 1508.0,
-      "attack_rating": 1.094,
-      "defense_rating": 0.817
+      "attack_rating": 1.123,
+      "defense_rating": 0.803
     },
     {
       "team": "VfL Wolfsburg",
@@ -62,40 +62,40 @@
       "wins": 6,
       "draws": 4,
       "losses": 2,
-      "avg_projected_position": 2.76,
-      "promotion_probability": 0.5695,
-      "champion_probability": 0.1399,
-      "playoff_probability": 0.2043,
+      "avg_projected_position": 2.73,
+      "promotion_probability": 0.599,
+      "champion_probability": 0.1054,
+      "playoff_probability": 0.1926,
       "position_distribution": [
-        0.1399,
-        0.4296,
-        0.2043,
-        0.109,
-        0.0572,
-        0.0286,
-        0.0151,
-        0.0086,
+        0.1054,
+        0.4936,
+        0.1926,
+        0.099,
+        0.05,
+        0.0277,
+        0.0159,
+        0.0085,
         0.004,
-        0.0018,
-        0.0007,
+        0.002,
+        0.0005,
         0.0006,
-        0.0004,
         0.0001,
+        0.0,
         0.0001,
         0.0,
         0.0,
         0.0
       ],
       "projected_points": {
-        "mean": 61.9,
+        "mean": 62.1,
         "p10": 54,
         "p50": 62,
         "p90": 70
       },
       "elo_rating": 1536.8,
       "elo_start_of_season": 1500,
-      "attack_rating": 1.344,
-      "defense_rating": 0.945
+      "attack_rating": 1.345,
+      "defense_rating": 0.946
     },
     {
       "team": "1. FC Nürnberg",
@@ -107,40 +107,40 @@
       "wins": 7,
       "draws": 3,
       "losses": 3,
-      "avg_projected_position": 4.57,
-      "promotion_probability": 0.1698,
-      "champion_probability": 0.0309,
-      "playoff_probability": 0.2109,
+      "avg_projected_position": 4.58,
+      "promotion_probability": 0.1507,
+      "champion_probability": 0.0153,
+      "playoff_probability": 0.2424,
       "position_distribution": [
-        0.0309,
-        0.1389,
-        0.2109,
-        0.1934,
-        0.1509,
-        0.0982,
-        0.0694,
-        0.0389,
-        0.0258,
-        0.0177,
+        0.0153,
+        0.1354,
+        0.2424,
+        0.1946,
+        0.1353,
+        0.0985,
+        0.066,
+        0.0429,
+        0.0286,
+        0.0176,
         0.0117,
-        0.0055,
-        0.0034,
-        0.0025,
-        0.0009,
+        0.0056,
+        0.003,
+        0.0014,
         0.0008,
+        0.0007,
         0.0002,
         0.0
       ],
       "projected_points": {
-        "mean": 56.1,
+        "mean": 55.9,
         "p10": 48,
         "p50": 56,
         "p90": 64
       },
       "elo_rating": 1531.8,
       "elo_start_of_season": 1508.0,
-      "attack_rating": 1.063,
-      "defense_rating": 0.921
+      "attack_rating": 1.064,
+      "defense_rating": 0.922
     },
     {
       "team": "1. FC Magdeburg",
@@ -153,27 +153,27 @@
       "draws": 2,
       "losses": 3,
       "avg_projected_position": 4.95,
-      "promotion_probability": 0.1334,
-      "champion_probability": 0.0168,
-      "playoff_probability": 0.1896,
+      "promotion_probability": 0.1407,
+      "champion_probability": 0.0147,
+      "playoff_probability": 0.2003,
       "position_distribution": [
-        0.0168,
-        0.1166,
-        0.1896,
-        0.1824,
-        0.1565,
-        0.1158,
-        0.0774,
-        0.051,
-        0.036,
-        0.0216,
-        0.0165,
-        0.0094,
-        0.0051,
-        0.0025,
-        0.0022,
-        0.0004,
-        0.0001,
+        0.0147,
+        0.126,
+        0.2003,
+        0.1818,
+        0.1404,
+        0.104,
+        0.0804,
+        0.055,
+        0.0359,
+        0.0254,
+        0.0144,
+        0.0099,
+        0.0044,
+        0.003,
+        0.0019,
+        0.0016,
+        0.0008,
         0.0001
       ],
       "projected_points": {
@@ -185,97 +185,97 @@
       "elo_rating": 1523.1,
       "elo_start_of_season": 1481.7,
       "attack_rating": 1.131,
-      "defense_rating": 1.058
+      "defense_rating": 1.059
     },
     {
       "team": "1. FC Kaiserslautern",
       "current_points": 22,
-      "current_gd": 3,
+      "current_gd": 0,
       "current_gf": 12,
-      "current_ga": 9,
-      "matches_played": 12,
+      "current_ga": 12,
+      "matches_played": 13,
       "wins": 6,
       "draws": 4,
-      "losses": 2,
-      "avg_projected_position": 5.08,
-      "promotion_probability": 0.1215,
-      "champion_probability": 0.0175,
-      "playoff_probability": 0.1787,
+      "losses": 3,
+      "avg_projected_position": 5.94,
+      "promotion_probability": 0.0635,
+      "champion_probability": 0.0041,
+      "playoff_probability": 0.1301,
       "position_distribution": [
-        0.0175,
-        0.104,
-        0.1787,
-        0.1865,
-        0.1584,
-        0.1132,
-        0.0812,
-        0.0585,
-        0.0381,
-        0.0261,
-        0.0157,
-        0.0079,
-        0.0066,
-        0.0042,
-        0.0022,
-        0.0007,
-        0.0004,
-        0.0001
+        0.0041,
+        0.0594,
+        0.1301,
+        0.1607,
+        0.1547,
+        0.1336,
+        0.1088,
+        0.0772,
+        0.0579,
+        0.0416,
+        0.0269,
+        0.0174,
+        0.0133,
+        0.0063,
+        0.0043,
+        0.002,
+        0.0012,
+        0.0005
       ],
       "projected_points": {
-        "mean": 55.1,
-        "p10": 47,
-        "p50": 55,
-        "p90": 63
+        "mean": 53.0,
+        "p10": 45,
+        "p50": 53,
+        "p90": 61
       },
-      "elo_rating": 1541.4,
+      "elo_rating": 1530.6,
       "elo_start_of_season": 1509.7,
-      "attack_rating": 0.95,
-      "defense_rating": 0.853
+      "attack_rating": 0.934,
+      "defense_rating": 0.875
     },
     {
       "team": "Hannover 96",
-      "current_points": 15,
-      "current_gd": -5,
-      "current_gf": 14,
+      "current_points": 18,
+      "current_gd": -4,
+      "current_gf": 15,
       "current_ga": 19,
-      "matches_played": 12,
-      "wins": 4,
+      "matches_played": 13,
+      "wins": 5,
       "draws": 3,
       "losses": 5,
-      "avg_projected_position": 8.16,
-      "promotion_probability": 0.0164,
+      "avg_projected_position": 7.26,
+      "promotion_probability": 0.0301,
       "champion_probability": 0.0014,
-      "playoff_probability": 0.0462,
+      "playoff_probability": 0.0695,
       "position_distribution": [
         0.0014,
-        0.015,
-        0.0462,
-        0.0723,
-        0.1018,
-        0.1168,
-        0.1111,
-        0.1162,
-        0.1002,
-        0.0864,
-        0.0652,
-        0.0491,
-        0.0399,
-        0.0285,
-        0.0216,
-        0.0157,
-        0.0086,
-        0.004
+        0.0287,
+        0.0695,
+        0.1053,
+        0.1307,
+        0.1281,
+        0.1234,
+        0.0993,
+        0.0816,
+        0.0676,
+        0.0529,
+        0.0376,
+        0.0282,
+        0.0201,
+        0.0131,
+        0.0084,
+        0.0032,
+        0.0009
       ],
       "projected_points": {
-        "mean": 48.5,
-        "p10": 40,
-        "p50": 48,
-        "p90": 57
+        "mean": 50.1,
+        "p10": 42,
+        "p50": 50,
+        "p90": 58
       },
-      "elo_rating": 1533.5,
+      "elo_rating": 1542.8,
       "elo_start_of_season": 1557.6,
-      "attack_rating": 1.07,
-      "defense_rating": 0.938
+      "attack_rating": 1.064,
+      "defense_rating": 0.922
     },
     {
       "team": "DSC Arminia Bielefeld",
@@ -287,40 +287,40 @@
       "wins": 5,
       "draws": 2,
       "losses": 5,
-      "avg_projected_position": 8.25,
-      "promotion_probability": 0.0175,
-      "champion_probability": 0.0014,
-      "playoff_probability": 0.0445,
+      "avg_projected_position": 8.11,
+      "promotion_probability": 0.0188,
+      "champion_probability": 0.0008,
+      "playoff_probability": 0.0531,
       "position_distribution": [
-        0.0014,
-        0.0161,
-        0.0445,
-        0.0705,
-        0.091,
-        0.1164,
-        0.1173,
-        0.1148,
-        0.0935,
-        0.0844,
-        0.0722,
-        0.0561,
-        0.04,
-        0.0332,
-        0.022,
-        0.0161,
+        0.0008,
+        0.018,
+        0.0531,
+        0.0775,
+        0.0976,
+        0.1168,
+        0.1125,
+        0.1033,
+        0.094,
+        0.0887,
+        0.0664,
+        0.0508,
+        0.0433,
+        0.0306,
+        0.0219,
+        0.0143,
         0.0067,
-        0.0038
+        0.0037
       ],
       "projected_points": {
-        "mean": 48.2,
+        "mean": 48.4,
         "p10": 40,
         "p50": 48,
         "p90": 56
       },
       "elo_rating": 1488.3,
       "elo_start_of_season": 1481.0,
-      "attack_rating": 1.046,
-      "defense_rating": 1.01
+      "attack_rating": 1.047,
+      "defense_rating": 1.011
     },
     {
       "team": "1. FC Heidenheim 1846",
@@ -332,32 +332,32 @@
       "wins": 5,
       "draws": 4,
       "losses": 4,
-      "avg_projected_position": 8.42,
-      "promotion_probability": 0.0137,
-      "champion_probability": 0.0012,
-      "playoff_probability": 0.0357,
+      "avg_projected_position": 8.45,
+      "promotion_probability": 0.0142,
+      "champion_probability": 0.0005,
+      "playoff_probability": 0.0411,
       "position_distribution": [
-        0.0012,
-        0.0125,
-        0.0357,
-        0.066,
-        0.0894,
-        0.113,
-        0.1245,
-        0.1028,
-        0.1061,
-        0.0872,
-        0.0724,
-        0.0599,
-        0.0456,
-        0.0327,
-        0.0242,
-        0.014,
-        0.0094,
-        0.0034
+        0.0005,
+        0.0137,
+        0.0411,
+        0.0643,
+        0.0948,
+        0.1043,
+        0.1089,
+        0.1139,
+        0.1013,
+        0.0882,
+        0.0713,
+        0.0625,
+        0.0498,
+        0.0352,
+        0.0229,
+        0.0143,
+        0.0102,
+        0.0028
       ],
       "projected_points": {
-        "mean": 48.0,
+        "mean": 47.8,
         "p10": 40,
         "p50": 48,
         "p90": 56
@@ -365,7 +365,7 @@
       "elo_rating": 1503.4,
       "elo_start_of_season": 1500,
       "attack_rating": 1.11,
-      "defense_rating": 1.139
+      "defense_rating": 1.14
     },
     {
       "team": "VfL Bochum",
@@ -377,130 +377,130 @@
       "wins": 5,
       "draws": 2,
       "losses": 6,
-      "avg_projected_position": 9.49,
-      "promotion_probability": 0.006,
-      "champion_probability": 0.0003,
-      "playoff_probability": 0.0207,
+      "avg_projected_position": 9.47,
+      "promotion_probability": 0.0056,
+      "champion_probability": 0.0002,
+      "playoff_probability": 0.0205,
       "position_distribution": [
-        0.0003,
-        0.0057,
-        0.0207,
-        0.0386,
-        0.0591,
-        0.0839,
-        0.0964,
-        0.1122,
-        0.1093,
-        0.1034,
+        0.0002,
+        0.0054,
+        0.0205,
+        0.0438,
+        0.0629,
+        0.0874,
         0.0935,
-        0.0746,
-        0.0632,
-        0.0475,
+        0.1051,
+        0.1057,
+        0.0983,
+        0.0919,
+        0.0796,
+        0.0647,
+        0.0504,
         0.0394,
-        0.0284,
-        0.0158,
-        0.008
+        0.0262,
+        0.0171,
+        0.0079
       ],
       "projected_points": {
         "mean": 45.9,
         "p10": 38,
         "p50": 46,
-        "p90": 54
+        "p90": 53
       },
       "elo_rating": 1492.9,
       "elo_start_of_season": 1502.9,
-      "attack_rating": 0.909,
-      "defense_rating": 0.909
+      "attack_rating": 0.91,
+      "defense_rating": 0.91
+    },
+    {
+      "team": "Dynamo Dresden",
+      "current_points": 15,
+      "current_gd": -4,
+      "current_gf": 19,
+      "current_ga": 23,
+      "matches_played": 13,
+      "wins": 4,
+      "draws": 3,
+      "losses": 6,
+      "avg_projected_position": 10.68,
+      "promotion_probability": 0.0022,
+      "champion_probability": 0.0001,
+      "playoff_probability": 0.0117,
+      "position_distribution": [
+        0.0001,
+        0.0021,
+        0.0117,
+        0.0214,
+        0.0442,
+        0.0549,
+        0.0738,
+        0.0897,
+        0.0995,
+        0.0936,
+        0.0955,
+        0.0902,
+        0.0856,
+        0.0689,
+        0.0582,
+        0.0497,
+        0.039,
+        0.0219
+      ],
+      "projected_points": {
+        "mean": 43.8,
+        "p10": 36,
+        "p50": 44,
+        "p90": 52
+      },
+      "elo_rating": 1483.3,
+      "elo_start_of_season": 1492.9,
+      "attack_rating": 1.04,
+      "defense_rating": 1.076
     },
     {
       "team": "FC St. Pauli",
       "current_points": 15,
-      "current_gd": -1,
-      "current_gf": 15,
-      "current_ga": 16,
-      "matches_played": 12,
+      "current_gd": -2,
+      "current_gf": 16,
+      "current_ga": 18,
+      "matches_played": 13,
       "wins": 3,
       "draws": 6,
-      "losses": 3,
-      "avg_projected_position": 9.96,
-      "promotion_probability": 0.0046,
-      "champion_probability": 0.0004,
-      "playoff_probability": 0.0151,
+      "losses": 4,
+      "avg_projected_position": 11.05,
+      "promotion_probability": 0.0021,
+      "champion_probability": 0.0002,
+      "playoff_probability": 0.0072,
       "position_distribution": [
-        0.0004,
-        0.0042,
-        0.0151,
-        0.0309,
-        0.0562,
-        0.0737,
-        0.0915,
-        0.0975,
-        0.1029,
-        0.1014,
-        0.095,
-        0.0838,
-        0.0677,
-        0.0566,
-        0.0463,
-        0.0364,
-        0.0256,
-        0.0148
-      ],
-      "projected_points": {
-        "mean": 45.0,
-        "p10": 37,
-        "p50": 45,
-        "p90": 53
-      },
-      "elo_rating": 1527.9,
-      "elo_start_of_season": 1539.1,
-      "attack_rating": 0.915,
-      "defense_rating": 0.945
-    },
-    {
-      "team": "Dynamo Dresden",
-      "current_points": 12,
-      "current_gd": -5,
-      "current_gf": 17,
-      "current_ga": 22,
-      "matches_played": 12,
-      "wins": 3,
-      "draws": 3,
-      "losses": 6,
-      "avg_projected_position": 11.74,
-      "promotion_probability": 0.0011,
-      "champion_probability": 0.0003,
-      "playoff_probability": 0.0066,
-      "position_distribution": [
-        0.0003,
-        0.0008,
-        0.0066,
-        0.0123,
-        0.0226,
-        0.035,
-        0.0558,
-        0.071,
-        0.0804,
-        0.0873,
-        0.0911,
-        0.0952,
+        0.0002,
+        0.0019,
+        0.0072,
+        0.0184,
+        0.0303,
+        0.0495,
+        0.0669,
+        0.0805,
+        0.0907,
+        0.1015,
+        0.0971,
         0.0961,
-        0.0901,
-        0.085,
-        0.0715,
-        0.0613,
-        0.0376
+        0.0917,
+        0.08,
+        0.0718,
+        0.051,
+        0.0421,
+        0.0231
       ],
       "projected_points": {
-        "mean": 41.9,
-        "p10": 34,
-        "p50": 42,
-        "p90": 50
+        "mean": 43.0,
+        "p10": 35,
+        "p50": 43,
+        "p90": 51
       },
-      "elo_rating": 1473.5,
-      "elo_start_of_season": 1492.9,
-      "attack_rating": 1.034,
-      "defense_rating": 1.082
+      "elo_rating": 1518.1,
+      "elo_start_of_season": 1539.1,
+      "attack_rating": 0.905,
+      "defense_rating": 0.963
     },
     {
       "team": "SV Darmstadt 98",
@@ -512,85 +512,40 @@
       "wins": 3,
       "draws": 3,
       "losses": 7,
-      "avg_projected_position": 12.12,
-      "promotion_probability": 0.0008,
-      "champion_probability": 0.0001,
-      "playoff_probability": 0.0031,
+      "avg_projected_position": 12.07,
+      "promotion_probability": 0.0006,
+      "champion_probability": 0.0,
+      "playoff_probability": 0.0034,
       "position_distribution": [
-        0.0001,
-        0.0007,
-        0.0031,
-        0.0088,
-        0.0163,
-        0.0306,
-        0.0459,
-        0.0595,
-        0.0745,
-        0.0862,
-        0.0993,
-        0.1,
-        0.0978,
-        0.0963,
-        0.0912,
-        0.0757,
-        0.0663,
-        0.0477
+        0.0,
+        0.0006,
+        0.0034,
+        0.0108,
+        0.0198,
+        0.0315,
+        0.047,
+        0.061,
+        0.073,
+        0.0842,
+        0.1004,
+        0.0965,
+        0.0952,
+        0.0964,
+        0.0895,
+        0.0762,
+        0.0653,
+        0.0492
       ],
       "projected_points": {
-        "mean": 41.5,
+        "mean": 41.6,
         "p10": 34,
         "p50": 41,
         "p90": 49
       },
       "elo_rating": 1471.4,
       "elo_start_of_season": 1505.3,
-      "attack_rating": 0.992,
-      "defense_rating": 0.992
-    },
-    {
-      "team": "VfL Osnabrück",
-      "current_points": 12,
-      "current_gd": -4,
-      "current_gf": 14,
-      "current_ga": 18,
-      "matches_played": 12,
-      "wins": 3,
-      "draws": 3,
-      "losses": 6,
-      "avg_projected_position": 13.0,
-      "promotion_probability": 0.0004,
-      "champion_probability": 0.0,
-      "playoff_probability": 0.0024,
-      "position_distribution": [
-        0.0,
-        0.0004,
-        0.0024,
-        0.0056,
-        0.0126,
-        0.0199,
-        0.0321,
-        0.0439,
-        0.0564,
-        0.0674,
-        0.0811,
-        0.0921,
-        0.0989,
-        0.1056,
-        0.0989,
-        0.1038,
-        0.0976,
-        0.0813
-      ],
-      "projected_points": {
-        "mean": 39.6,
-        "p10": 32,
-        "p50": 40,
-        "p90": 47
-      },
-      "elo_rating": 1451.5,
-      "elo_start_of_season": 1471.7,
-      "attack_rating": 0.884,
-      "defense_rating": 1.007
+      "attack_rating": 0.993,
+      "defense_rating": 0.993
     },
     {
       "team": "Eintracht Braunschweig",
@@ -602,29 +557,29 @@
       "wins": 4,
       "draws": 2,
       "losses": 6,
-      "avg_projected_position": 13.28,
+      "avg_projected_position": 13.27,
       "promotion_probability": 0.0004,
       "champion_probability": 0.0,
-      "playoff_probability": 0.0013,
+      "playoff_probability": 0.0016,
       "position_distribution": [
         0.0,
         0.0004,
-        0.0013,
-        0.0042,
-        0.0089,
-        0.0189,
-        0.026,
-        0.0366,
-        0.0501,
-        0.0616,
-        0.0785,
-        0.0903,
-        0.102,
-        0.1116,
-        0.1081,
-        0.1073,
-        0.1098,
-        0.0844
+        0.0016,
+        0.005,
+        0.0097,
+        0.0148,
+        0.0244,
+        0.0399,
+        0.0552,
+        0.0623,
+        0.0789,
+        0.091,
+        0.0942,
+        0.1034,
+        0.1155,
+        0.112,
+        0.108,
+        0.0837
       ],
       "projected_points": {
         "mean": 39.1,
@@ -634,8 +589,53 @@
       },
       "elo_rating": 1458.7,
       "elo_start_of_season": 1464.4,
-      "attack_rating": 0.829,
-      "defense_rating": 1.058
+      "attack_rating": 0.83,
+      "defense_rating": 1.059
+    },
+    {
+      "team": "Holstein Kiel",
+      "current_points": 11,
+      "current_gd": -3,
+      "current_gf": 14,
+      "current_ga": 17,
+      "matches_played": 13,
+      "wins": 2,
+      "draws": 5,
+      "losses": 6,
+      "avg_projected_position": 13.5,
+      "promotion_probability": 0.0001,
+      "champion_probability": 0.0,
+      "playoff_probability": 0.001,
+      "position_distribution": [
+        0.0,
+        0.0001,
+        0.001,
+        0.0033,
+        0.0081,
+        0.0159,
+        0.0213,
+        0.0361,
+        0.0461,
+        0.0639,
+        0.0731,
+        0.0885,
+        0.0961,
+        0.1067,
+        0.1072,
+        0.1184,
+        0.1084,
+        0.1058
+      ],
+      "projected_points": {
+        "mean": 38.4,
+        "p10": 31,
+        "p50": 38,
+        "p90": 46
+      },
+      "elo_rating": 1464.9,
+      "elo_start_of_season": 1498.6,
+      "attack_rating": 0.863,
+      "defense_rating": 0.946
     },
     {
       "team": "Energie Cottbus",
@@ -647,32 +647,32 @@
       "wins": 2,
       "draws": 5,
       "losses": 5,
-      "avg_projected_position": 13.93,
-      "promotion_probability": 0.0001,
+      "avg_projected_position": 13.85,
+      "promotion_probability": 0.0003,
       "champion_probability": 0.0,
-      "playoff_probability": 0.0009,
+      "playoff_probability": 0.0018,
       "position_distribution": [
         0.0,
-        0.0001,
-        0.0009,
-        0.0032,
-        0.0054,
-        0.0129,
-        0.0193,
-        0.0308,
-        0.0397,
-        0.0518,
-        0.0617,
-        0.0773,
-        0.0913,
-        0.1016,
-        0.1208,
-        0.1227,
-        0.1307,
-        0.1298
+        0.0003,
+        0.0018,
+        0.004,
+        0.0073,
+        0.0116,
+        0.0204,
+        0.0305,
+        0.044,
+        0.0502,
+        0.0652,
+        0.0812,
+        0.0911,
+        0.1017,
+        0.1096,
+        0.1185,
+        0.1321,
+        0.1305
       ],
       "projected_points": {
-        "mean": 37.8,
+        "mean": 38.0,
         "p10": 30,
         "p50": 38,
         "p90": 46
@@ -683,38 +683,38 @@
       "defense_rating": 1.191
     },
     {
-      "team": "Karlsruher SC",
+      "team": "VfL Osnabrück",
       "current_points": 12,
-      "current_gd": -9,
-      "current_gf": 15,
-      "current_ga": 24,
-      "matches_played": 12,
+      "current_gd": -5,
+      "current_gf": 14,
+      "current_ga": 19,
+      "matches_played": 13,
       "wins": 3,
       "draws": 3,
-      "losses": 6,
-      "avg_projected_position": 14.17,
+      "losses": 7,
+      "avg_projected_position": 13.94,
       "promotion_probability": 0.0001,
       "champion_probability": 0.0,
-      "playoff_probability": 0.0009,
+      "playoff_probability": 0.0012,
       "position_distribution": [
         0.0,
         0.0001,
-        0.0009,
-        0.002,
-        0.0048,
-        0.01,
-        0.0175,
-        0.0267,
-        0.0322,
-        0.0489,
-        0.0576,
-        0.0758,
-        0.0883,
-        0.1052,
-        0.1195,
-        0.1263,
-        0.1354,
-        0.1488
+        0.0012,
+        0.0024,
+        0.006,
+        0.0104,
+        0.0174,
+        0.0285,
+        0.0396,
+        0.0522,
+        0.0621,
+        0.0781,
+        0.0945,
+        0.1128,
+        0.1146,
+        0.128,
+        0.1267,
+        0.1254
       ],
       "projected_points": {
         "mean": 37.7,
@@ -722,55 +722,55 @@
         "p50": 38,
         "p90": 45
       },
-      "elo_rating": 1468.7,
-      "elo_start_of_season": 1496.1,
-      "attack_rating": 0.998,
-      "defense_rating": 1.239
+      "elo_rating": 1442.1,
+      "elo_start_of_season": 1471.7,
+      "attack_rating": 0.846,
+      "defense_rating": 0.993
     },
     {
-      "team": "Holstein Kiel",
-      "current_points": 8,
-      "current_gd": -6,
-      "current_gf": 11,
-      "current_ga": 17,
-      "matches_played": 12,
-      "wins": 1,
-      "draws": 5,
-      "losses": 6,
-      "avg_projected_position": 14.86,
+      "team": "Karlsruher SC",
+      "current_points": 12,
+      "current_gd": -13,
+      "current_gf": 15,
+      "current_ga": 28,
+      "matches_played": 13,
+      "wins": 3,
+      "draws": 3,
+      "losses": 7,
+      "avg_projected_position": 14.99,
       "promotion_probability": 0.0,
       "champion_probability": 0.0,
-      "playoff_probability": 0.0003,
+      "playoff_probability": 0.0001,
       "position_distribution": [
         0.0,
         0.0,
-        0.0003,
-        0.0008,
+        0.0001,
+        0.0019,
         0.003,
-        0.0061,
-        0.0105,
-        0.0157,
-        0.0268,
-        0.0345,
-        0.0457,
-        0.0642,
-        0.0773,
-        0.0917,
-        0.1063,
-        0.1421,
-        0.1642,
-        0.2108
+        0.0045,
+        0.0094,
+        0.0148,
+        0.0216,
+        0.0309,
+        0.0493,
+        0.0544,
+        0.0701,
+        0.0937,
+        0.1163,
+        0.1418,
+        0.1684,
+        0.2198
       ],
       "projected_points": {
-        "mean": 35.7,
-        "p10": 28,
+        "mean": 36.1,
+        "p10": 29,
         "p50": 36,
-        "p90": 43
+        "p90": 44
       },
-      "elo_rating": 1454.2,
-      "elo_start_of_season": 1498.6,
-      "attack_rating": 0.841,
-      "defense_rating": 0.962
+      "elo_rating": 1463.8,
+      "elo_start_of_season": 1496.1,
+      "attack_rating": 0.981,
+      "defense_rating": 1.266
     },
     {
       "team": "SpVgg Greuther Fürth",
@@ -782,40 +782,40 @@
       "wins": 3,
       "draws": 3,
       "losses": 6,
-      "avg_projected_position": 14.98,
-      "promotion_probability": 0.0001,
+      "avg_projected_position": 14.99,
+      "promotion_probability": 0.0002,
       "champion_probability": 0.0,
-      "playoff_probability": 0.0004,
+      "playoff_probability": 0.0002,
       "position_distribution": [
         0.0,
-        0.0001,
-        0.0004,
-        0.0015,
-        0.0023,
-        0.0058,
-        0.0089,
-        0.0152,
-        0.024,
-        0.0323,
-        0.0421,
-        0.0582,
-        0.0764,
-        0.0901,
-        0.1113,
-        0.1381,
-        0.1679,
-        0.2254
+        0.0002,
+        0.0002,
+        0.0011,
+        0.0037,
+        0.0063,
+        0.01,
+        0.0138,
+        0.0213,
+        0.0318,
+        0.0424,
+        0.06,
+        0.0747,
+        0.0894,
+        0.1129,
+        0.1369,
+        0.1706,
+        0.2247
       ],
       "projected_points": {
         "mean": 35.9,
-        "p10": 29,
+        "p10": 28,
         "p50": 36,
         "p90": 44
       },
       "elo_rating": 1452.5,
       "elo_start_of_season": 1467.8,
       "attack_rating": 0.938,
-      "defense_rating": 1.251
+      "defense_rating": 1.252
     }
   ],
   "trajectories": {
@@ -8380,6 +8380,10 @@
         {
           "matchday": 12,
           "points": 34
+        },
+        {
+          "matchday": 13,
+          "points": 37
         }
       ],
       "1. FC Heidenheim 1846": [
@@ -8483,6 +8487,10 @@
         },
         {
           "matchday": 12,
+          "points": 12
+        },
+        {
+          "matchday": 13,
           "points": 12
         }
       ],
@@ -8588,6 +8596,10 @@
         {
           "matchday": 12,
           "points": 8
+        },
+        {
+          "matchday": 13,
+          "points": 11
         }
       ],
       "Karlsruher SC": [
@@ -8637,6 +8649,10 @@
         },
         {
           "matchday": 12,
+          "points": 12
+        },
+        {
+          "matchday": 13,
           "points": 12
         }
       ],
@@ -8888,6 +8904,10 @@
         {
           "matchday": 12,
           "points": 22
+        },
+        {
+          "matchday": 13,
+          "points": 22
         }
       ],
       "FC St. Pauli": [
@@ -8937,6 +8957,10 @@
         },
         {
           "matchday": 12,
+          "points": 15
+        },
+        {
+          "matchday": 13,
           "points": 15
         }
       ],
@@ -9092,6 +9116,10 @@
         {
           "matchday": 12,
           "points": 12
+        },
+        {
+          "matchday": 13,
+          "points": 15
         }
       ],
       "Energie Cottbus": [
@@ -9192,6 +9220,10 @@
         {
           "matchday": 12,
           "points": 15
+        },
+        {
+          "matchday": 13,
+          "points": 18
         }
       ]
     }
@@ -10104,7 +10136,7 @@
         "is_home": false,
         "win_probability": 0.254,
         "draw_probability": 0.195,
-        "expected_points": 0.959,
+        "expected_points": 0.958,
         "difficulty": 4,
         "schedule_ep": 0.909
       },
@@ -10112,7 +10144,7 @@
         "matchday": 15,
         "opponent": "1. FC Nürnberg",
         "is_home": true,
-        "win_probability": 0.399,
+        "win_probability": 0.4,
         "draw_probability": 0.226,
         "expected_points": 1.425,
         "difficulty": 3,
@@ -10152,41 +10184,41 @@
         "matchday": 19,
         "opponent": "VfL Osnabrück",
         "is_home": true,
-        "win_probability": 0.493,
-        "draw_probability": 0.224,
-        "expected_points": 1.704,
+        "win_probability": 0.5,
+        "draw_probability": 0.226,
+        "expected_points": 1.727,
         "difficulty": 2,
-        "schedule_ep": 1.618
+        "schedule_ep": 1.641
       },
       {
         "matchday": 20,
         "opponent": "Holstein Kiel",
         "is_home": false,
-        "win_probability": 0.41,
+        "win_probability": 0.396,
         "draw_probability": 0.238,
-        "expected_points": 1.468,
+        "expected_points": 1.426,
         "difficulty": 3,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.354
       },
       {
         "matchday": 21,
         "opponent": "Hertha BSC",
         "is_home": true,
-        "win_probability": 0.346,
-        "draw_probability": 0.231,
-        "expected_points": 1.268,
+        "win_probability": 0.332,
+        "draw_probability": 0.23,
+        "expected_points": 1.224,
         "difficulty": 3,
-        "schedule_ep": 1.204
+        "schedule_ep": 1.163
       },
       {
         "matchday": 22,
         "opponent": "1. FC Kaiserslautern",
         "is_home": false,
-        "win_probability": 0.33,
+        "win_probability": 0.343,
         "draw_probability": 0.237,
-        "expected_points": 1.227,
+        "expected_points": 1.268,
         "difficulty": 3,
-        "schedule_ep": 1.166
+        "schedule_ep": 1.205
       },
       {
         "matchday": 23,
@@ -10202,31 +10234,31 @@
         "matchday": 24,
         "opponent": "Hannover 96",
         "is_home": false,
-        "win_probability": 0.325,
-        "draw_probability": 0.222,
-        "expected_points": 1.198,
+        "win_probability": 0.321,
+        "draw_probability": 0.223,
+        "expected_points": 1.187,
         "difficulty": 3,
-        "schedule_ep": 1.137
+        "schedule_ep": 1.127
       },
       {
         "matchday": 25,
         "opponent": "Dynamo Dresden",
         "is_home": true,
-        "win_probability": 0.475,
-        "draw_probability": 0.213,
-        "expected_points": 1.639,
+        "win_probability": 0.471,
+        "draw_probability": 0.214,
+        "expected_points": 1.626,
         "difficulty": 2,
-        "schedule_ep": 1.552
+        "schedule_ep": 1.539
       },
       {
         "matchday": 26,
         "opponent": "Karlsruher SC",
         "is_home": false,
-        "win_probability": 0.459,
-        "draw_probability": 0.21,
-        "expected_points": 1.585,
+        "win_probability": 0.474,
+        "draw_probability": 0.208,
+        "expected_points": 1.629,
         "difficulty": 2,
-        "schedule_ep": 1.499
+        "schedule_ep": 1.541
       },
       {
         "matchday": 27,
@@ -10242,11 +10274,11 @@
         "matchday": 28,
         "opponent": "FC St. Pauli",
         "is_home": false,
-        "win_probability": 0.378,
-        "draw_probability": 0.235,
-        "expected_points": 1.368,
+        "win_probability": 0.388,
+        "draw_probability": 0.234,
+        "expected_points": 1.399,
         "difficulty": 3,
-        "schedule_ep": 1.299
+        "schedule_ep": 1.328
       },
       {
         "matchday": 29,
@@ -10294,7 +10326,7 @@
         "is_home": true,
         "win_probability": 0.443,
         "draw_probability": 0.235,
-        "expected_points": 1.563,
+        "expected_points": 1.564,
         "difficulty": 2,
         "schedule_ep": 1.484
       },
@@ -10324,51 +10356,51 @@
         "matchday": 14,
         "opponent": "VfL Osnabrück",
         "is_home": true,
-        "win_probability": 0.41,
-        "draw_probability": 0.232,
-        "expected_points": 1.462,
+        "win_probability": 0.418,
+        "draw_probability": 0.236,
+        "expected_points": 1.489,
         "difficulty": 3,
-        "schedule_ep": 1.618
+        "schedule_ep": 1.641
       },
       {
         "matchday": 15,
         "opponent": "Dynamo Dresden",
         "is_home": false,
-        "win_probability": 0.308,
-        "draw_probability": 0.213,
-        "expected_points": 1.136,
+        "win_probability": 0.304,
+        "draw_probability": 0.212,
+        "expected_points": 1.124,
         "difficulty": 3,
-        "schedule_ep": 1.315
+        "schedule_ep": 1.302
       },
       {
         "matchday": 16,
         "opponent": "Holstein Kiel",
         "is_home": true,
-        "win_probability": 0.407,
+        "win_probability": 0.393,
         "draw_probability": 0.238,
-        "expected_points": 1.46,
+        "expected_points": 1.418,
         "difficulty": 3,
-        "schedule_ep": 1.612
+        "schedule_ep": 1.572
       },
       {
         "matchday": 17,
         "opponent": "1. FC Kaiserslautern",
         "is_home": false,
-        "win_probability": 0.259,
-        "draw_probability": 0.225,
-        "expected_points": 1.003,
+        "win_probability": 0.271,
+        "draw_probability": 0.228,
+        "expected_points": 1.041,
         "difficulty": 4,
-        "schedule_ep": 1.166
+        "schedule_ep": 1.205
       },
       {
         "matchday": 18,
         "opponent": "Hannover 96",
         "is_home": false,
-        "win_probability": 0.251,
-        "draw_probability": 0.209,
-        "expected_points": 0.963,
+        "win_probability": 0.248,
+        "draw_probability": 0.21,
+        "expected_points": 0.955,
         "difficulty": 4,
-        "schedule_ep": 1.137
+        "schedule_ep": 1.127
       },
       {
         "matchday": 19,
@@ -10376,7 +10408,7 @@
         "is_home": true,
         "win_probability": 0.357,
         "draw_probability": 0.221,
-        "expected_points": 1.293,
+        "expected_points": 1.292,
         "difficulty": 3,
         "schedule_ep": 1.464
       },
@@ -10395,7 +10427,7 @@
         "opponent": "VfL Wolfsburg",
         "is_home": true,
         "win_probability": 0.252,
-        "draw_probability": 0.195,
+        "draw_probability": 0.194,
         "expected_points": 0.951,
         "difficulty": 4,
         "schedule_ep": 1.135
@@ -10404,21 +10436,21 @@
         "matchday": 22,
         "opponent": "Karlsruher SC",
         "is_home": true,
-        "win_probability": 0.456,
-        "draw_probability": 0.21,
-        "expected_points": 1.577,
+        "win_probability": 0.471,
+        "draw_probability": 0.208,
+        "expected_points": 1.621,
         "difficulty": 2,
-        "schedule_ep": 1.743
+        "schedule_ep": 1.784
       },
       {
         "matchday": 23,
         "opponent": "FC St. Pauli",
         "is_home": false,
-        "win_probability": 0.301,
-        "draw_probability": 0.229,
-        "expected_points": 1.133,
+        "win_probability": 0.311,
+        "draw_probability": 0.23,
+        "expected_points": 1.162,
         "difficulty": 3,
-        "schedule_ep": 1.299
+        "schedule_ep": 1.328
       },
       {
         "matchday": 24,
@@ -10464,7 +10496,7 @@
         "matchday": 28,
         "opponent": "Eintracht Braunschweig",
         "is_home": true,
-        "win_probability": 0.449,
+        "win_probability": 0.45,
         "draw_probability": 0.23,
         "expected_points": 1.579,
         "difficulty": 2,
@@ -10474,11 +10506,11 @@
         "matchday": 29,
         "opponent": "Hertha BSC",
         "is_home": false,
-        "win_probability": 0.208,
-        "draw_probability": 0.203,
-        "expected_points": 0.827,
-        "difficulty": 4,
-        "schedule_ep": 0.993
+        "win_probability": 0.197,
+        "draw_probability": 0.198,
+        "expected_points": 0.789,
+        "difficulty": 5,
+        "schedule_ep": 0.954
       },
       {
         "matchday": 30,
@@ -10494,485 +10526,41 @@
         "matchday": 31,
         "opponent": "VfL Osnabrück",
         "is_home": false,
-        "win_probability": 0.333,
-        "draw_probability": 0.231,
-        "expected_points": 1.229,
-        "difficulty": 3,
-        "schedule_ep": 1.394
-      },
-      {
-        "matchday": 32,
-        "opponent": "Dynamo Dresden",
-        "is_home": true,
-        "win_probability": 0.388,
-        "draw_probability": 0.218,
-        "expected_points": 1.381,
-        "difficulty": 3,
-        "schedule_ep": 1.552
-      },
-      {
-        "matchday": 33,
-        "opponent": "Holstein Kiel",
-        "is_home": false,
-        "win_probability": 0.332,
-        "draw_probability": 0.237,
-        "expected_points": 1.234,
-        "difficulty": 3,
-        "schedule_ep": 1.394
-      },
-      {
-        "matchday": 34,
-        "opponent": "1. FC Kaiserslautern",
-        "is_home": true,
-        "win_probability": 0.328,
-        "draw_probability": 0.236,
-        "expected_points": 1.22,
-        "difficulty": 3,
-        "schedule_ep": 1.38
-      }
-    ],
-    "Dynamo Dresden": [
-      {
-        "matchday": 13,
-        "opponent": "FC St. Pauli",
-        "is_home": true,
-        "win_probability": 0.415,
-        "draw_probability": 0.238,
-        "expected_points": 1.482,
-        "difficulty": 3,
-        "schedule_ep": 1.52
-      },
-      {
-        "matchday": 14,
-        "opponent": "DSC Arminia Bielefeld",
-        "is_home": false,
-        "win_probability": 0.32,
-        "draw_probability": 0.222,
-        "expected_points": 1.184,
-        "difficulty": 3,
-        "schedule_ep": 1.232
-      },
-      {
-        "matchday": 15,
-        "opponent": "Energie Cottbus",
-        "is_home": true,
-        "win_probability": 0.479,
-        "draw_probability": 0.213,
-        "expected_points": 1.651,
-        "difficulty": 2,
-        "schedule_ep": 1.688
-      },
-      {
-        "matchday": 16,
-        "opponent": "Karlsruher SC",
-        "is_home": false,
-        "win_probability": 0.413,
-        "draw_probability": 0.216,
-        "expected_points": 1.456,
-        "difficulty": 3,
-        "schedule_ep": 1.499
-      },
-      {
-        "matchday": 17,
-        "opponent": "VfL Wolfsburg",
-        "is_home": true,
-        "win_probability": 0.292,
-        "draw_probability": 0.207,
-        "expected_points": 1.083,
-        "difficulty": 4,
-        "schedule_ep": 1.135
-      },
-      {
-        "matchday": 18,
-        "opponent": "1. FC Nürnberg",
-        "is_home": true,
-        "win_probability": 0.359,
-        "draw_probability": 0.23,
-        "expected_points": 1.306,
-        "difficulty": 3,
-        "schedule_ep": 1.351
-      },
-      {
-        "matchday": 19,
-        "opponent": "SV Darmstadt 98",
-        "is_home": false,
-        "win_probability": 0.331,
-        "draw_probability": 0.228,
-        "expected_points": 1.221,
-        "difficulty": 3,
-        "schedule_ep": 1.267
-      },
-      {
-        "matchday": 20,
-        "opponent": "1. FC Heidenheim 1846",
-        "is_home": true,
-        "win_probability": 0.428,
-        "draw_probability": 0.214,
-        "expected_points": 1.497,
-        "difficulty": 2,
-        "schedule_ep": 1.54
-      },
-      {
-        "matchday": 21,
-        "opponent": "VfL Bochum",
-        "is_home": false,
-        "win_probability": 0.328,
-        "draw_probability": 0.24,
-        "expected_points": 1.223,
-        "difficulty": 3,
-        "schedule_ep": 1.267
-      },
-      {
-        "matchday": 22,
-        "opponent": "Eintracht Braunschweig",
-        "is_home": true,
-        "win_probability": 0.489,
-        "draw_probability": 0.229,
-        "expected_points": 1.697,
-        "difficulty": 2,
-        "schedule_ep": 1.728
-      },
-      {
-        "matchday": 23,
-        "opponent": "Hertha BSC",
-        "is_home": false,
-        "win_probability": 0.241,
-        "draw_probability": 0.219,
-        "expected_points": 0.943,
-        "difficulty": 4,
-        "schedule_ep": 0.993
-      },
-      {
-        "matchday": 24,
-        "opponent": "VfL Osnabrück",
-        "is_home": true,
-        "win_probability": 0.45,
-        "draw_probability": 0.234,
-        "expected_points": 1.583,
-        "difficulty": 2,
-        "schedule_ep": 1.618
-      },
-      {
-        "matchday": 25,
-        "opponent": "1. FC Magdeburg",
-        "is_home": false,
-        "win_probability": 0.311,
-        "draw_probability": 0.213,
-        "expected_points": 1.148,
-        "difficulty": 3,
-        "schedule_ep": 1.199
-      },
-      {
-        "matchday": 26,
-        "opponent": "Holstein Kiel",
-        "is_home": true,
-        "win_probability": 0.446,
-        "draw_probability": 0.24,
-        "expected_points": 1.578,
-        "difficulty": 2,
-        "schedule_ep": 1.612
-      },
-      {
-        "matchday": 27,
-        "opponent": "Hannover 96",
-        "is_home": true,
-        "win_probability": 0.363,
-        "draw_probability": 0.229,
-        "expected_points": 1.318,
-        "difficulty": 3,
-        "schedule_ep": 1.362
-      },
-      {
-        "matchday": 28,
-        "opponent": "SpVgg Greuther Fürth",
-        "is_home": false,
-        "win_probability": 0.438,
-        "draw_probability": 0.218,
-        "expected_points": 1.532,
-        "difficulty": 2,
-        "schedule_ep": 1.573
-      },
-      {
-        "matchday": 29,
-        "opponent": "1. FC Kaiserslautern",
-        "is_home": true,
-        "win_probability": 0.365,
-        "draw_probability": 0.243,
-        "expected_points": 1.34,
-        "difficulty": 3,
-        "schedule_ep": 1.38
-      },
-      {
-        "matchday": 30,
-        "opponent": "FC St. Pauli",
-        "is_home": false,
-        "win_probability": 0.339,
-        "draw_probability": 0.238,
-        "expected_points": 1.255,
-        "difficulty": 3,
-        "schedule_ep": 1.299
-      },
-      {
-        "matchday": 31,
-        "opponent": "DSC Arminia Bielefeld",
-        "is_home": true,
-        "win_probability": 0.399,
-        "draw_probability": 0.226,
-        "expected_points": 1.422,
-        "difficulty": 3,
-        "schedule_ep": 1.464
-      },
-      {
-        "matchday": 32,
-        "opponent": "Energie Cottbus",
-        "is_home": false,
-        "win_probability": 0.394,
-        "draw_probability": 0.218,
-        "expected_points": 1.401,
-        "difficulty": 3,
-        "schedule_ep": 1.446
-      },
-      {
-        "matchday": 33,
-        "opponent": "Karlsruher SC",
-        "is_home": true,
-        "win_probability": 0.5,
-        "draw_probability": 0.208,
-        "expected_points": 1.707,
-        "difficulty": 2,
-        "schedule_ep": 1.743
-      },
-      {
-        "matchday": 34,
-        "opponent": "VfL Wolfsburg",
-        "is_home": false,
-        "win_probability": 0.221,
-        "draw_probability": 0.19,
-        "expected_points": 0.854,
-        "difficulty": 4,
-        "schedule_ep": 0.909
-      }
-    ],
-    "FC St. Pauli": [
-      {
-        "matchday": 13,
-        "opponent": "Dynamo Dresden",
-        "is_home": false,
-        "win_probability": 0.347,
-        "draw_probability": 0.238,
-        "expected_points": 1.28,
-        "difficulty": 3,
-        "schedule_ep": 1.315
-      },
-      {
-        "matchday": 14,
-        "opponent": "1. FC Heidenheim 1846",
-        "is_home": true,
-        "win_probability": 0.422,
-        "draw_probability": 0.23,
-        "expected_points": 1.495,
-        "difficulty": 2,
-        "schedule_ep": 1.54
-      },
-      {
-        "matchday": 15,
-        "opponent": "VfL Osnabrück",
-        "is_home": false,
-        "win_probability": 0.367,
-        "draw_probability": 0.255,
-        "expected_points": 1.357,
-        "difficulty": 3,
-        "schedule_ep": 1.394
-      },
-      {
-        "matchday": 16,
-        "opponent": "Hertha BSC",
-        "is_home": true,
-        "win_probability": 0.308,
-        "draw_probability": 0.251,
-        "expected_points": 1.175,
-        "difficulty": 3,
-        "schedule_ep": 1.204
-      },
-      {
-        "matchday": 17,
-        "opponent": "Eintracht Braunschweig",
-        "is_home": false,
-        "win_probability": 0.403,
-        "draw_probability": 0.256,
-        "expected_points": 1.464,
-        "difficulty": 3,
-        "schedule_ep": 1.505
-      },
-      {
-        "matchday": 18,
-        "opponent": "SpVgg Greuther Fürth",
-        "is_home": false,
-        "win_probability": 0.431,
-        "draw_probability": 0.234,
-        "expected_points": 1.527,
-        "difficulty": 2,
-        "schedule_ep": 1.573
-      },
-      {
-        "matchday": 19,
-        "opponent": "Holstein Kiel",
-        "is_home": true,
-        "win_probability": 0.436,
-        "draw_probability": 0.259,
-        "expected_points": 1.567,
-        "difficulty": 2,
-        "schedule_ep": 1.612
-      },
-      {
-        "matchday": 20,
-        "opponent": "1. FC Kaiserslautern",
-        "is_home": false,
-        "win_probability": 0.294,
-        "draw_probability": 0.257,
-        "expected_points": 1.14,
-        "difficulty": 4,
-        "schedule_ep": 1.166
-      },
-      {
-        "matchday": 21,
-        "opponent": "DSC Arminia Bielefeld",
-        "is_home": true,
-        "win_probability": 0.393,
-        "draw_probability": 0.243,
-        "expected_points": 1.423,
-        "difficulty": 3,
-        "schedule_ep": 1.464
-      },
-      {
-        "matchday": 22,
-        "opponent": "VfL Wolfsburg",
-        "is_home": false,
-        "win_probability": 0.228,
-        "draw_probability": 0.208,
-        "expected_points": 0.892,
-        "difficulty": 4,
-        "schedule_ep": 0.909
-      },
-      {
-        "matchday": 23,
-        "opponent": "Energie Cottbus",
-        "is_home": true,
-        "win_probability": 0.47,
-        "draw_probability": 0.229,
-        "expected_points": 1.638,
-        "difficulty": 2,
-        "schedule_ep": 1.688
-      },
-      {
-        "matchday": 24,
-        "opponent": "Karlsruher SC",
-        "is_home": false,
-        "win_probability": 0.408,
-        "draw_probability": 0.232,
-        "expected_points": 1.456,
-        "difficulty": 3,
-        "schedule_ep": 1.499
-      },
-      {
-        "matchday": 25,
-        "opponent": "Hannover 96",
-        "is_home": true,
-        "win_probability": 0.36,
-        "draw_probability": 0.246,
-        "expected_points": 1.326,
-        "difficulty": 3,
-        "schedule_ep": 1.362
-      },
-      {
-        "matchday": 26,
-        "opponent": "SV Darmstadt 98",
-        "is_home": true,
-        "win_probability": 0.402,
-        "draw_probability": 0.247,
-        "expected_points": 1.454,
-        "difficulty": 3,
-        "schedule_ep": 1.496
-      },
-      {
-        "matchday": 27,
-        "opponent": "1. FC Nürnberg",
-        "is_home": false,
-        "win_probability": 0.287,
-        "draw_probability": 0.241,
-        "expected_points": 1.101,
-        "difficulty": 4,
-        "schedule_ep": 1.127
-      },
-      {
-        "matchday": 28,
-        "opponent": "1. FC Magdeburg",
-        "is_home": true,
-        "win_probability": 0.388,
+        "win_probability": 0.341,
         "draw_probability": 0.235,
-        "expected_points": 1.397,
+        "expected_points": 1.259,
         "difficulty": 3,
-        "schedule_ep": 1.438
+        "schedule_ep": 1.421
       },
       {
-        "matchday": 29,
-        "opponent": "VfL Bochum",
-        "is_home": false,
-        "win_probability": 0.326,
-        "draw_probability": 0.259,
-        "expected_points": 1.236,
-        "difficulty": 3,
-        "schedule_ep": 1.267
-      },
-      {
-        "matchday": 30,
+        "matchday": 32,
         "opponent": "Dynamo Dresden",
         "is_home": true,
-        "win_probability": 0.423,
-        "draw_probability": 0.238,
-        "expected_points": 1.507,
-        "difficulty": 2,
-        "schedule_ep": 1.552
+        "win_probability": 0.383,
+        "draw_probability": 0.218,
+        "expected_points": 1.368,
+        "difficulty": 3,
+        "schedule_ep": 1.539
       },
       {
-        "matchday": 31,
-        "opponent": "1. FC Heidenheim 1846",
+        "matchday": 33,
+        "opponent": "Holstein Kiel",
         "is_home": false,
-        "win_probability": 0.344,
-        "draw_probability": 0.23,
+        "win_probability": 0.319,
+        "draw_probability": 0.235,
+        "expected_points": 1.192,
+        "difficulty": 3,
+        "schedule_ep": 1.354
+      },
+      {
+        "matchday": 34,
+        "opponent": "1. FC Kaiserslautern",
+        "is_home": true,
+        "win_probability": 0.341,
+        "draw_probability": 0.237,
         "expected_points": 1.26,
         "difficulty": 3,
-        "schedule_ep": 1.295
-      },
-      {
-        "matchday": 32,
-        "opponent": "VfL Osnabrück",
-        "is_home": true,
-        "win_probability": 0.44,
-        "draw_probability": 0.252,
-        "expected_points": 1.572,
-        "difficulty": 2,
-        "schedule_ep": 1.618
-      },
-      {
-        "matchday": 33,
-        "opponent": "Hertha BSC",
-        "is_home": false,
-        "win_probability": 0.245,
-        "draw_probability": 0.239,
-        "expected_points": 0.974,
-        "difficulty": 4,
-        "schedule_ep": 0.993
-      },
-      {
-        "matchday": 34,
-        "opponent": "Eintracht Braunschweig",
-        "is_home": true,
-        "win_probability": 0.477,
-        "draw_probability": 0.247,
-        "expected_points": 1.678,
-        "difficulty": 2,
-        "schedule_ep": 1.728
+        "schedule_ep": 1.42
       }
     ],
     "Eintracht Braunschweig": [
@@ -10992,7 +10580,7 @@
         "is_home": false,
         "win_probability": 0.268,
         "draw_probability": 0.236,
-        "expected_points": 1.039,
+        "expected_points": 1.038,
         "difficulty": 4,
         "schedule_ep": 1.267
       },
@@ -11000,11 +10588,11 @@
         "matchday": 15,
         "opponent": "Karlsruher SC",
         "is_home": true,
-        "win_probability": 0.414,
-        "draw_probability": 0.231,
-        "expected_points": 1.474,
-        "difficulty": 3,
-        "schedule_ep": 1.743
+        "win_probability": 0.428,
+        "draw_probability": 0.23,
+        "expected_points": 1.514,
+        "difficulty": 2,
+        "schedule_ep": 1.784
       },
       {
         "matchday": 16,
@@ -11020,11 +10608,11 @@
         "matchday": 17,
         "opponent": "FC St. Pauli",
         "is_home": true,
-        "win_probability": 0.342,
-        "draw_probability": 0.256,
-        "expected_points": 1.281,
+        "win_probability": 0.351,
+        "draw_probability": 0.255,
+        "expected_points": 1.309,
         "difficulty": 3,
-        "schedule_ep": 1.52
+        "schedule_ep": 1.55
       },
       {
         "matchday": 18,
@@ -11050,51 +10638,51 @@
         "matchday": 20,
         "opponent": "Hertha BSC",
         "is_home": false,
-        "win_probability": 0.193,
-        "draw_probability": 0.219,
-        "expected_points": 0.798,
+        "win_probability": 0.183,
+        "draw_probability": 0.214,
+        "expected_points": 0.763,
         "difficulty": 5,
-        "schedule_ep": 0.993
+        "schedule_ep": 0.954
       },
       {
         "matchday": 21,
         "opponent": "VfL Osnabrück",
         "is_home": true,
-        "win_probability": 0.373,
-        "draw_probability": 0.254,
-        "expected_points": 1.372,
+        "win_probability": 0.38,
+        "draw_probability": 0.259,
+        "expected_points": 1.398,
         "difficulty": 3,
-        "schedule_ep": 1.618
+        "schedule_ep": 1.641
       },
       {
         "matchday": 22,
         "opponent": "Dynamo Dresden",
         "is_home": false,
-        "win_probability": 0.282,
+        "win_probability": 0.278,
         "draw_probability": 0.229,
-        "expected_points": 1.074,
+        "expected_points": 1.063,
         "difficulty": 4,
-        "schedule_ep": 1.315
+        "schedule_ep": 1.302
       },
       {
         "matchday": 23,
         "opponent": "1. FC Kaiserslautern",
         "is_home": true,
-        "win_probability": 0.299,
-        "draw_probability": 0.256,
-        "expected_points": 1.154,
-        "difficulty": 4,
-        "schedule_ep": 1.38
+        "win_probability": 0.311,
+        "draw_probability": 0.257,
+        "expected_points": 1.191,
+        "difficulty": 3,
+        "schedule_ep": 1.42
       },
       {
         "matchday": 24,
         "opponent": "Holstein Kiel",
         "is_home": false,
-        "win_probability": 0.303,
-        "draw_probability": 0.257,
-        "expected_points": 1.166,
-        "difficulty": 3,
-        "schedule_ep": 1.394
+        "win_probability": 0.291,
+        "draw_probability": 0.255,
+        "expected_points": 1.129,
+        "difficulty": 4,
+        "schedule_ep": 1.354
       },
       {
         "matchday": 25,
@@ -11110,18 +10698,18 @@
         "matchday": 26,
         "opponent": "Hannover 96",
         "is_home": false,
-        "win_probability": 0.232,
-        "draw_probability": 0.225,
-        "expected_points": 0.92,
+        "win_probability": 0.229,
+        "draw_probability": 0.226,
+        "expected_points": 0.912,
         "difficulty": 4,
-        "schedule_ep": 1.137
+        "schedule_ep": 1.127
       },
       {
         "matchday": 27,
         "opponent": "DSC Arminia Bielefeld",
         "is_home": true,
         "win_probability": 0.326,
-        "draw_probability": 0.24,
+        "draw_probability": 0.239,
         "expected_points": 1.216,
         "difficulty": 3,
         "schedule_ep": 1.464
@@ -11140,7 +10728,7 @@
         "matchday": 29,
         "opponent": "1. FC Nürnberg",
         "is_home": true,
-        "win_probability": 0.292,
+        "win_probability": 0.291,
         "draw_probability": 0.241,
         "expected_points": 1.115,
         "difficulty": 4,
@@ -11170,11 +10758,11 @@
         "matchday": 32,
         "opponent": "Karlsruher SC",
         "is_home": false,
-        "win_probability": 0.337,
+        "win_probability": 0.349,
         "draw_probability": 0.23,
-        "expected_points": 1.239,
+        "expected_points": 1.278,
         "difficulty": 3,
-        "schedule_ep": 1.499
+        "schedule_ep": 1.541
       },
       {
         "matchday": 33,
@@ -11190,11 +10778,11 @@
         "matchday": 34,
         "opponent": "FC St. Pauli",
         "is_home": false,
-        "win_probability": 0.276,
-        "draw_probability": 0.247,
-        "expected_points": 1.075,
+        "win_probability": 0.284,
+        "draw_probability": 0.248,
+        "expected_points": 1.101,
         "difficulty": 4,
-        "schedule_ep": 1.299
+        "schedule_ep": 1.328
       }
     ],
     "VfL Wolfsburg": [
@@ -11222,7 +10810,7 @@
         "matchday": 15,
         "opponent": "SpVgg Greuther Fürth",
         "is_home": false,
-        "win_probability": 0.598,
+        "win_probability": 0.599,
         "draw_probability": 0.185,
         "expected_points": 1.981,
         "difficulty": 1,
@@ -11233,8 +10821,8 @@
         "opponent": "DSC Arminia Bielefeld",
         "is_home": true,
         "win_probability": 0.554,
-        "draw_probability": 0.201,
-        "expected_points": 1.861,
+        "draw_probability": 0.2,
+        "expected_points": 1.862,
         "difficulty": 1,
         "schedule_ep": 1.464
       },
@@ -11242,48 +10830,48 @@
         "matchday": 17,
         "opponent": "Dynamo Dresden",
         "is_home": false,
-        "win_probability": 0.501,
+        "win_probability": 0.497,
         "draw_probability": 0.207,
-        "expected_points": 1.71,
+        "expected_points": 1.697,
         "difficulty": 2,
-        "schedule_ep": 1.315
+        "schedule_ep": 1.302
       },
       {
         "matchday": 18,
         "opponent": "1. FC Kaiserslautern",
         "is_home": false,
-        "win_probability": 0.428,
-        "draw_probability": 0.233,
-        "expected_points": 1.518,
+        "win_probability": 0.443,
+        "draw_probability": 0.232,
+        "expected_points": 1.561,
         "difficulty": 2,
-        "schedule_ep": 1.166
+        "schedule_ep": 1.205
       },
       {
         "matchday": 19,
         "opponent": "Hannover 96",
         "is_home": true,
-        "win_probability": 0.513,
-        "draw_probability": 0.211,
-        "expected_points": 1.751,
+        "win_probability": 0.508,
+        "draw_probability": 0.213,
+        "expected_points": 1.736,
         "difficulty": 2,
-        "schedule_ep": 1.362
+        "schedule_ep": 1.351
       },
       {
         "matchday": 20,
         "opponent": "Karlsruher SC",
         "is_home": true,
-        "win_probability": 0.661,
-        "draw_probability": 0.166,
-        "expected_points": 2.15,
+        "win_probability": 0.676,
+        "draw_probability": 0.161,
+        "expected_points": 2.188,
         "difficulty": 1,
-        "schedule_ep": 1.743
+        "schedule_ep": 1.784
       },
       {
         "matchday": 21,
         "opponent": "Energie Cottbus",
         "is_home": false,
         "win_probability": 0.553,
-        "draw_probability": 0.195,
+        "draw_probability": 0.194,
         "expected_points": 1.855,
         "difficulty": 1,
         "schedule_ep": 1.446
@@ -11292,11 +10880,11 @@
         "matchday": 22,
         "opponent": "FC St. Pauli",
         "is_home": true,
-        "win_probability": 0.564,
-        "draw_probability": 0.208,
-        "expected_points": 1.9,
+        "win_probability": 0.575,
+        "draw_probability": 0.205,
+        "expected_points": 1.931,
         "difficulty": 1,
-        "schedule_ep": 1.52
+        "schedule_ep": 1.55
       },
       {
         "matchday": 23,
@@ -11322,7 +10910,7 @@
         "matchday": 25,
         "opponent": "1. FC Heidenheim 1846",
         "is_home": false,
-        "win_probability": 0.5,
+        "win_probability": 0.501,
         "draw_probability": 0.201,
         "expected_points": 1.702,
         "difficulty": 2,
@@ -11342,31 +10930,31 @@
         "matchday": 27,
         "opponent": "VfL Osnabrück",
         "is_home": false,
-        "win_probability": 0.519,
-        "draw_probability": 0.216,
-        "expected_points": 1.772,
+        "win_probability": 0.526,
+        "draw_probability": 0.218,
+        "expected_points": 1.795,
         "difficulty": 2,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.421
       },
       {
         "matchday": 28,
         "opponent": "Hertha BSC",
         "is_home": true,
-        "win_probability": 0.448,
+        "win_probability": 0.432,
         "draw_probability": 0.226,
-        "expected_points": 1.568,
+        "expected_points": 1.524,
         "difficulty": 2,
-        "schedule_ep": 1.204
+        "schedule_ep": 1.163
       },
       {
         "matchday": 29,
         "opponent": "Holstein Kiel",
         "is_home": false,
-        "win_probability": 0.514,
-        "draw_probability": 0.222,
-        "expected_points": 1.764,
+        "win_probability": 0.499,
+        "draw_probability": 0.225,
+        "expected_points": 1.722,
         "difficulty": 2,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.354
       },
       {
         "matchday": 30,
@@ -11384,7 +10972,7 @@
         "is_home": false,
         "win_probability": 0.461,
         "draw_probability": 0.208,
-        "expected_points": 1.591,
+        "expected_points": 1.592,
         "difficulty": 2,
         "schedule_ep": 1.199
       },
@@ -11404,7 +10992,7 @@
         "is_home": false,
         "win_probability": 0.467,
         "draw_probability": 0.214,
-        "expected_points": 1.615,
+        "expected_points": 1.616,
         "difficulty": 2,
         "schedule_ep": 1.232
       },
@@ -11412,899 +11000,11 @@
         "matchday": 34,
         "opponent": "Dynamo Dresden",
         "is_home": true,
-        "win_probability": 0.589,
-        "draw_probability": 0.19,
-        "expected_points": 1.956,
+        "win_probability": 0.584,
+        "draw_probability": 0.191,
+        "expected_points": 1.943,
         "difficulty": 1,
-        "schedule_ep": 1.552
-      }
-    ],
-    "Hertha BSC": [
-      {
-        "matchday": 13,
-        "opponent": "Karlsruher SC",
-        "is_home": true,
-        "win_probability": 0.609,
-        "draw_probability": 0.196,
-        "expected_points": 2.022,
-        "difficulty": 1,
-        "schedule_ep": 1.743
-      },
-      {
-        "matchday": 14,
-        "opponent": "Hannover 96",
-        "is_home": false,
-        "win_probability": 0.393,
-        "draw_probability": 0.244,
-        "expected_points": 1.424,
-        "difficulty": 3,
-        "schedule_ep": 1.137
-      },
-      {
-        "matchday": 15,
-        "opponent": "SV Darmstadt 98",
-        "is_home": true,
-        "win_probability": 0.515,
-        "draw_probability": 0.231,
-        "expected_points": 1.775,
-        "difficulty": 2,
-        "schedule_ep": 1.496
-      },
-      {
-        "matchday": 16,
-        "opponent": "FC St. Pauli",
-        "is_home": false,
-        "win_probability": 0.441,
-        "draw_probability": 0.251,
-        "expected_points": 1.574,
-        "difficulty": 2,
-        "schedule_ep": 1.299
-      },
-      {
-        "matchday": 17,
-        "opponent": "1. FC Nürnberg",
-        "is_home": true,
-        "win_probability": 0.465,
-        "draw_probability": 0.24,
-        "expected_points": 1.634,
-        "difficulty": 2,
-        "schedule_ep": 1.351
-      },
-      {
-        "matchday": 18,
-        "opponent": "VfL Bochum",
-        "is_home": true,
-        "win_probability": 0.502,
-        "draw_probability": 0.244,
-        "expected_points": 1.75,
-        "difficulty": 2,
-        "schedule_ep": 1.484
-      },
-      {
-        "matchday": 19,
-        "opponent": "1. FC Heidenheim 1846",
-        "is_home": false,
-        "win_probability": 0.459,
-        "draw_probability": 0.225,
-        "expected_points": 1.601,
-        "difficulty": 2,
-        "schedule_ep": 1.295
-      },
-      {
-        "matchday": 20,
-        "opponent": "Eintracht Braunschweig",
-        "is_home": true,
-        "win_probability": 0.588,
-        "draw_probability": 0.219,
-        "expected_points": 1.983,
-        "difficulty": 1,
-        "schedule_ep": 1.728
-      },
-      {
-        "matchday": 21,
-        "opponent": "1. FC Magdeburg",
-        "is_home": false,
-        "win_probability": 0.423,
-        "draw_probability": 0.231,
-        "expected_points": 1.501,
-        "difficulty": 2,
-        "schedule_ep": 1.199
-      },
-      {
-        "matchday": 22,
-        "opponent": "VfL Osnabrück",
-        "is_home": true,
-        "win_probability": 0.551,
-        "draw_probability": 0.229,
-        "expected_points": 1.882,
-        "difficulty": 1,
-        "schedule_ep": 1.618
-      },
-      {
-        "matchday": 23,
-        "opponent": "Dynamo Dresden",
-        "is_home": true,
-        "win_probability": 0.54,
-        "draw_probability": 0.219,
-        "expected_points": 1.838,
-        "difficulty": 2,
-        "schedule_ep": 1.552
-      },
-      {
-        "matchday": 24,
-        "opponent": "SpVgg Greuther Fürth",
-        "is_home": false,
-        "win_probability": 0.549,
-        "draw_probability": 0.214,
-        "expected_points": 1.861,
-        "difficulty": 2,
-        "schedule_ep": 1.573
-      },
-      {
-        "matchday": 25,
-        "opponent": "Holstein Kiel",
-        "is_home": true,
-        "win_probability": 0.545,
-        "draw_probability": 0.236,
-        "expected_points": 1.869,
-        "difficulty": 2,
-        "schedule_ep": 1.612
-      },
-      {
-        "matchday": 26,
-        "opponent": "DSC Arminia Bielefeld",
-        "is_home": false,
-        "win_probability": 0.428,
-        "draw_probability": 0.239,
-        "expected_points": 1.524,
-        "difficulty": 2,
-        "schedule_ep": 1.232
-      },
-      {
-        "matchday": 27,
-        "opponent": "1. FC Kaiserslautern",
-        "is_home": true,
-        "win_probability": 0.465,
-        "draw_probability": 0.252,
-        "expected_points": 1.648,
-        "difficulty": 2,
-        "schedule_ep": 1.38
-      },
-      {
-        "matchday": 28,
-        "opponent": "VfL Wolfsburg",
-        "is_home": false,
-        "win_probability": 0.327,
-        "draw_probability": 0.226,
-        "expected_points": 1.206,
-        "difficulty": 3,
-        "schedule_ep": 0.909
-      },
-      {
-        "matchday": 29,
-        "opponent": "Energie Cottbus",
-        "is_home": true,
-        "win_probability": 0.589,
-        "draw_probability": 0.203,
-        "expected_points": 1.97,
-        "difficulty": 1,
-        "schedule_ep": 1.688
-      },
-      {
-        "matchday": 30,
-        "opponent": "Karlsruher SC",
-        "is_home": false,
-        "win_probability": 0.527,
-        "draw_probability": 0.216,
-        "expected_points": 1.797,
-        "difficulty": 2,
-        "schedule_ep": 1.499
-      },
-      {
-        "matchday": 31,
-        "opponent": "Hannover 96",
-        "is_home": true,
-        "win_probability": 0.47,
-        "draw_probability": 0.238,
-        "expected_points": 1.648,
-        "difficulty": 2,
-        "schedule_ep": 1.362
-      },
-      {
-        "matchday": 32,
-        "opponent": "SV Darmstadt 98",
-        "is_home": false,
-        "win_probability": 0.437,
-        "draw_probability": 0.243,
-        "expected_points": 1.553,
-        "difficulty": 2,
-        "schedule_ep": 1.267
-      },
-      {
-        "matchday": 33,
-        "opponent": "FC St. Pauli",
-        "is_home": true,
-        "win_probability": 0.516,
-        "draw_probability": 0.239,
-        "expected_points": 1.788,
-        "difficulty": 2,
-        "schedule_ep": 1.52
-      },
-      {
-        "matchday": 34,
-        "opponent": "1. FC Nürnberg",
-        "is_home": false,
-        "win_probability": 0.389,
-        "draw_probability": 0.246,
-        "expected_points": 1.412,
-        "difficulty": 3,
-        "schedule_ep": 1.127
-      }
-    ],
-    "Karlsruher SC": [
-      {
-        "matchday": 13,
-        "opponent": "Hertha BSC",
-        "is_home": false,
-        "win_probability": 0.195,
-        "draw_probability": 0.196,
-        "expected_points": 0.782,
-        "difficulty": 5,
-        "schedule_ep": 0.993
-      },
-      {
-        "matchday": 14,
-        "opponent": "Holstein Kiel",
-        "is_home": true,
-        "win_probability": 0.392,
-        "draw_probability": 0.237,
-        "expected_points": 1.413,
-        "difficulty": 3,
-        "schedule_ep": 1.612
-      },
-      {
-        "matchday": 15,
-        "opponent": "Eintracht Braunschweig",
-        "is_home": false,
-        "win_probability": 0.355,
-        "draw_probability": 0.231,
-        "expected_points": 1.296,
-        "difficulty": 3,
-        "schedule_ep": 1.505
-      },
-      {
-        "matchday": 16,
-        "opponent": "Dynamo Dresden",
-        "is_home": true,
-        "win_probability": 0.371,
-        "draw_probability": 0.216,
-        "expected_points": 1.328,
-        "difficulty": 3,
-        "schedule_ep": 1.552
-      },
-      {
-        "matchday": 17,
-        "opponent": "SpVgg Greuther Fürth",
-        "is_home": false,
-        "win_probability": 0.378,
-        "draw_probability": 0.213,
-        "expected_points": 1.347,
-        "difficulty": 3,
-        "schedule_ep": 1.573
-      },
-      {
-        "matchday": 18,
-        "opponent": "DSC Arminia Bielefeld",
-        "is_home": false,
-        "win_probability": 0.266,
-        "draw_probability": 0.207,
-        "expected_points": 1.005,
-        "difficulty": 4,
-        "schedule_ep": 1.232
-      },
-      {
-        "matchday": 19,
-        "opponent": "1. FC Kaiserslautern",
-        "is_home": true,
-        "win_probability": 0.313,
-        "draw_probability": 0.233,
-        "expected_points": 1.172,
-        "difficulty": 3,
-        "schedule_ep": 1.38
-      },
-      {
-        "matchday": 20,
-        "opponent": "VfL Wolfsburg",
-        "is_home": false,
-        "win_probability": 0.173,
-        "draw_probability": 0.166,
-        "expected_points": 0.684,
-        "difficulty": 5,
-        "schedule_ep": 0.909
-      },
-      {
-        "matchday": 21,
-        "opponent": "Hannover 96",
-        "is_home": true,
-        "win_probability": 0.307,
-        "draw_probability": 0.218,
-        "expected_points": 1.14,
-        "difficulty": 3,
-        "schedule_ep": 1.362
-      },
-      {
-        "matchday": 22,
-        "opponent": "Energie Cottbus",
-        "is_home": false,
-        "win_probability": 0.335,
-        "draw_probability": 0.21,
-        "expected_points": 1.213,
-        "difficulty": 3,
-        "schedule_ep": 1.446
-      },
-      {
-        "matchday": 23,
-        "opponent": "1. FC Nürnberg",
-        "is_home": false,
-        "win_probability": 0.234,
-        "draw_probability": 0.204,
-        "expected_points": 0.906,
-        "difficulty": 4,
-        "schedule_ep": 1.127
-      },
-      {
-        "matchday": 24,
-        "opponent": "FC St. Pauli",
-        "is_home": true,
-        "win_probability": 0.36,
-        "draw_probability": 0.232,
-        "expected_points": 1.312,
-        "difficulty": 3,
-        "schedule_ep": 1.52
-      },
-      {
-        "matchday": 25,
-        "opponent": "SV Darmstadt 98",
-        "is_home": false,
-        "win_probability": 0.277,
-        "draw_probability": 0.214,
-        "expected_points": 1.045,
-        "difficulty": 4,
-        "schedule_ep": 1.267
-      },
-      {
-        "matchday": 26,
-        "opponent": "1. FC Magdeburg",
-        "is_home": true,
-        "win_probability": 0.332,
-        "draw_probability": 0.21,
-        "expected_points": 1.205,
-        "difficulty": 3,
-        "schedule_ep": 1.438
-      },
-      {
-        "matchday": 27,
-        "opponent": "1. FC Heidenheim 1846",
-        "is_home": false,
-        "win_probability": 0.286,
-        "draw_probability": 0.2,
-        "expected_points": 1.057,
-        "difficulty": 4,
-        "schedule_ep": 1.295
-      },
-      {
-        "matchday": 28,
-        "opponent": "VfL Bochum",
-        "is_home": true,
-        "win_probability": 0.348,
-        "draw_probability": 0.234,
-        "expected_points": 1.278,
-        "difficulty": 3,
-        "schedule_ep": 1.484
-      },
-      {
-        "matchday": 29,
-        "opponent": "VfL Osnabrück",
-        "is_home": false,
-        "win_probability": 0.318,
-        "draw_probability": 0.227,
-        "expected_points": 1.18,
-        "difficulty": 3,
-        "schedule_ep": 1.394
-      },
-      {
-        "matchday": 30,
-        "opponent": "Hertha BSC",
-        "is_home": true,
-        "win_probability": 0.257,
-        "draw_probability": 0.216,
-        "expected_points": 0.988,
-        "difficulty": 4,
-        "schedule_ep": 1.204
-      },
-      {
-        "matchday": 31,
-        "opponent": "Holstein Kiel",
-        "is_home": false,
-        "win_probability": 0.317,
-        "draw_probability": 0.233,
-        "expected_points": 1.186,
-        "difficulty": 3,
-        "schedule_ep": 1.394
-      },
-      {
-        "matchday": 32,
-        "opponent": "Eintracht Braunschweig",
-        "is_home": true,
-        "win_probability": 0.434,
-        "draw_probability": 0.23,
-        "expected_points": 1.531,
-        "difficulty": 2,
-        "schedule_ep": 1.728
-      },
-      {
-        "matchday": 33,
-        "opponent": "Dynamo Dresden",
-        "is_home": false,
-        "win_probability": 0.292,
-        "draw_probability": 0.208,
-        "expected_points": 1.084,
-        "difficulty": 4,
-        "schedule_ep": 1.315
-      },
-      {
-        "matchday": 34,
-        "opponent": "SpVgg Greuther Fürth",
-        "is_home": true,
-        "win_probability": 0.464,
-        "draw_probability": 0.21,
-        "expected_points": 1.602,
-        "difficulty": 2,
-        "schedule_ep": 1.812
-      }
-    ],
-    "Holstein Kiel": [
-      {
-        "matchday": 13,
-        "opponent": "1. FC Kaiserslautern",
-        "is_home": true,
-        "win_probability": 0.329,
-        "draw_probability": 0.266,
-        "expected_points": 1.252,
-        "difficulty": 3,
-        "schedule_ep": 1.38
-      },
-      {
-        "matchday": 14,
-        "opponent": "Karlsruher SC",
-        "is_home": false,
-        "win_probability": 0.371,
-        "draw_probability": 0.237,
-        "expected_points": 1.35,
-        "difficulty": 3,
-        "schedule_ep": 1.499
-      },
-      {
-        "matchday": 15,
-        "opponent": "Hannover 96",
-        "is_home": true,
-        "win_probability": 0.327,
-        "draw_probability": 0.249,
-        "expected_points": 1.229,
-        "difficulty": 3,
-        "schedule_ep": 1.362
-      },
-      {
-        "matchday": 16,
-        "opponent": "Energie Cottbus",
-        "is_home": false,
-        "win_probability": 0.354,
-        "draw_probability": 0.238,
-        "expected_points": 1.301,
-        "difficulty": 3,
-        "schedule_ep": 1.446
-      },
-      {
-        "matchday": 17,
-        "opponent": "VfL Bochum",
-        "is_home": true,
-        "win_probability": 0.361,
-        "draw_probability": 0.266,
-        "expected_points": 1.348,
-        "difficulty": 3,
-        "schedule_ep": 1.484
-      },
-      {
-        "matchday": 18,
-        "opponent": "SV Darmstadt 98",
-        "is_home": true,
-        "win_probability": 0.367,
-        "draw_probability": 0.253,
-        "expected_points": 1.354,
-        "difficulty": 3,
-        "schedule_ep": 1.496
-      },
-      {
-        "matchday": 19,
-        "opponent": "FC St. Pauli",
-        "is_home": false,
-        "win_probability": 0.305,
-        "draw_probability": 0.259,
-        "expected_points": 1.175,
-        "difficulty": 3,
-        "schedule_ep": 1.299
-      },
-      {
-        "matchday": 20,
-        "opponent": "1. FC Magdeburg",
-        "is_home": true,
-        "win_probability": 0.352,
-        "draw_probability": 0.238,
-        "expected_points": 1.294,
-        "difficulty": 3,
-        "schedule_ep": 1.438
-      },
-      {
-        "matchday": 21,
-        "opponent": "1. FC Nürnberg",
-        "is_home": false,
-        "win_probability": 0.258,
-        "draw_probability": 0.24,
-        "expected_points": 1.014,
-        "difficulty": 4,
-        "schedule_ep": 1.127
-      },
-      {
-        "matchday": 22,
-        "opponent": "1. FC Heidenheim 1846",
-        "is_home": true,
-        "win_probability": 0.384,
-        "draw_probability": 0.235,
-        "expected_points": 1.388,
-        "difficulty": 3,
-        "schedule_ep": 1.54
-      },
-      {
-        "matchday": 23,
-        "opponent": "VfL Osnabrück",
-        "is_home": false,
-        "win_probability": 0.334,
-        "draw_probability": 0.259,
-        "expected_points": 1.262,
-        "difficulty": 3,
-        "schedule_ep": 1.394
-      },
-      {
-        "matchday": 24,
-        "opponent": "Eintracht Braunschweig",
-        "is_home": true,
-        "win_probability": 0.44,
-        "draw_probability": 0.257,
-        "expected_points": 1.576,
-        "difficulty": 2,
-        "schedule_ep": 1.728
-      },
-      {
-        "matchday": 25,
-        "opponent": "Hertha BSC",
-        "is_home": false,
-        "win_probability": 0.22,
-        "draw_probability": 0.236,
-        "expected_points": 0.895,
-        "difficulty": 4,
-        "schedule_ep": 0.993
-      },
-      {
-        "matchday": 26,
-        "opponent": "Dynamo Dresden",
-        "is_home": false,
-        "win_probability": 0.314,
-        "draw_probability": 0.24,
-        "expected_points": 1.182,
-        "difficulty": 3,
-        "schedule_ep": 1.315
-      },
-      {
-        "matchday": 27,
-        "opponent": "SpVgg Greuther Fürth",
-        "is_home": true,
-        "win_probability": 0.472,
-        "draw_probability": 0.234,
-        "expected_points": 1.649,
-        "difficulty": 2,
-        "schedule_ep": 1.812
-      },
-      {
-        "matchday": 28,
-        "opponent": "DSC Arminia Bielefeld",
-        "is_home": false,
-        "win_probability": 0.289,
-        "draw_probability": 0.241,
-        "expected_points": 1.108,
-        "difficulty": 4,
-        "schedule_ep": 1.232
-      },
-      {
-        "matchday": 29,
-        "opponent": "VfL Wolfsburg",
-        "is_home": true,
-        "win_probability": 0.264,
-        "draw_probability": 0.222,
-        "expected_points": 1.014,
-        "difficulty": 4,
-        "schedule_ep": 1.135
-      },
-      {
-        "matchday": 30,
-        "opponent": "1. FC Kaiserslautern",
-        "is_home": false,
-        "win_probability": 0.266,
-        "draw_probability": 0.257,
-        "expected_points": 1.055,
-        "difficulty": 4,
-        "schedule_ep": 1.166
-      },
-      {
-        "matchday": 31,
-        "opponent": "Karlsruher SC",
-        "is_home": true,
-        "win_probability": 0.449,
-        "draw_probability": 0.233,
-        "expected_points": 1.581,
-        "difficulty": 2,
-        "schedule_ep": 1.743
-      },
-      {
-        "matchday": 32,
-        "opponent": "Hannover 96",
-        "is_home": false,
-        "win_probability": 0.261,
-        "draw_probability": 0.239,
-        "expected_points": 1.022,
-        "difficulty": 4,
-        "schedule_ep": 1.137
-      },
-      {
-        "matchday": 33,
-        "opponent": "Energie Cottbus",
-        "is_home": true,
-        "win_probability": 0.431,
-        "draw_probability": 0.237,
-        "expected_points": 1.529,
-        "difficulty": 2,
-        "schedule_ep": 1.688
-      },
-      {
-        "matchday": 34,
-        "opponent": "VfL Bochum",
-        "is_home": false,
-        "win_probability": 0.295,
-        "draw_probability": 0.261,
-        "expected_points": 1.147,
-        "difficulty": 4,
-        "schedule_ep": 1.267
-      }
-    ],
-    "1. FC Kaiserslautern": [
-      {
-        "matchday": 13,
-        "opponent": "Holstein Kiel",
-        "is_home": false,
-        "win_probability": 0.405,
-        "draw_probability": 0.266,
-        "expected_points": 1.482,
-        "difficulty": 3,
-        "schedule_ep": 1.394
-      },
-      {
-        "matchday": 14,
-        "opponent": "SpVgg Greuther Fürth",
-        "is_home": true,
-        "win_probability": 0.556,
-        "draw_probability": 0.218,
-        "expected_points": 1.886,
-        "difficulty": 1,
-        "schedule_ep": 1.812
-      },
-      {
-        "matchday": 15,
-        "opponent": "DSC Arminia Bielefeld",
-        "is_home": false,
-        "win_probability": 0.363,
-        "draw_probability": 0.247,
-        "expected_points": 1.336,
-        "difficulty": 3,
-        "schedule_ep": 1.232
-      },
-      {
-        "matchday": 16,
-        "opponent": "Hannover 96",
-        "is_home": false,
-        "win_probability": 0.331,
-        "draw_probability": 0.25,
-        "expected_points": 1.243,
-        "difficulty": 3,
-        "schedule_ep": 1.137
-      },
-      {
-        "matchday": 17,
-        "opponent": "Energie Cottbus",
-        "is_home": true,
-        "win_probability": 0.516,
-        "draw_probability": 0.225,
-        "expected_points": 1.772,
-        "difficulty": 2,
-        "schedule_ep": 1.688
-      },
-      {
-        "matchday": 18,
-        "opponent": "VfL Wolfsburg",
-        "is_home": true,
-        "win_probability": 0.339,
-        "draw_probability": 0.233,
-        "expected_points": 1.249,
-        "difficulty": 3,
-        "schedule_ep": 1.135
-      },
-      {
-        "matchday": 19,
-        "opponent": "Karlsruher SC",
-        "is_home": false,
-        "win_probability": 0.454,
-        "draw_probability": 0.233,
-        "expected_points": 1.596,
-        "difficulty": 2,
-        "schedule_ep": 1.499
-      },
-      {
-        "matchday": 20,
-        "opponent": "FC St. Pauli",
-        "is_home": true,
-        "win_probability": 0.449,
-        "draw_probability": 0.257,
-        "expected_points": 1.603,
-        "difficulty": 2,
-        "schedule_ep": 1.52
-      },
-      {
-        "matchday": 21,
-        "opponent": "SV Darmstadt 98",
-        "is_home": false,
-        "win_probability": 0.372,
-        "draw_probability": 0.253,
-        "expected_points": 1.368,
-        "difficulty": 3,
-        "schedule_ep": 1.267
-      },
-      {
-        "matchday": 22,
-        "opponent": "1. FC Magdeburg",
-        "is_home": true,
-        "win_probability": 0.433,
-        "draw_probability": 0.237,
-        "expected_points": 1.536,
-        "difficulty": 2,
-        "schedule_ep": 1.438
-      },
-      {
-        "matchday": 23,
-        "opponent": "Eintracht Braunschweig",
-        "is_home": false,
-        "win_probability": 0.444,
-        "draw_probability": 0.256,
-        "expected_points": 1.59,
-        "difficulty": 2,
-        "schedule_ep": 1.505
-      },
-      {
-        "matchday": 24,
-        "opponent": "1. FC Heidenheim 1846",
-        "is_home": true,
-        "win_probability": 0.468,
-        "draw_probability": 0.23,
-        "expected_points": 1.635,
-        "difficulty": 2,
-        "schedule_ep": 1.54
-      },
-      {
-        "matchday": 25,
-        "opponent": "VfL Bochum",
-        "is_home": false,
-        "win_probability": 0.365,
-        "draw_probability": 0.266,
-        "expected_points": 1.361,
-        "difficulty": 3,
-        "schedule_ep": 1.267
-      },
-      {
-        "matchday": 26,
-        "opponent": "1. FC Nürnberg",
-        "is_home": true,
-        "win_probability": 0.398,
-        "draw_probability": 0.253,
-        "expected_points": 1.447,
-        "difficulty": 3,
-        "schedule_ep": 1.351
-      },
-      {
-        "matchday": 27,
-        "opponent": "Hertha BSC",
-        "is_home": false,
-        "win_probability": 0.282,
-        "draw_probability": 0.252,
-        "expected_points": 1.099,
-        "difficulty": 4,
-        "schedule_ep": 0.993
-      },
-      {
-        "matchday": 28,
-        "opponent": "VfL Osnabrück",
-        "is_home": true,
-        "win_probability": 0.482,
-        "draw_probability": 0.25,
-        "expected_points": 1.696,
-        "difficulty": 2,
-        "schedule_ep": 1.618
-      },
-      {
-        "matchday": 29,
-        "opponent": "Dynamo Dresden",
-        "is_home": false,
-        "win_probability": 0.391,
-        "draw_probability": 0.243,
-        "expected_points": 1.417,
-        "difficulty": 3,
-        "schedule_ep": 1.315
-      },
-      {
-        "matchday": 30,
-        "opponent": "Holstein Kiel",
-        "is_home": true,
-        "win_probability": 0.477,
-        "draw_probability": 0.257,
-        "expected_points": 1.688,
-        "difficulty": 2,
-        "schedule_ep": 1.612
-      },
-      {
-        "matchday": 31,
-        "opponent": "SpVgg Greuther Fürth",
-        "is_home": false,
-        "win_probability": 0.477,
-        "draw_probability": 0.233,
-        "expected_points": 1.663,
-        "difficulty": 2,
-        "schedule_ep": 1.573
-      },
-      {
-        "matchday": 32,
-        "opponent": "DSC Arminia Bielefeld",
-        "is_home": true,
-        "win_probability": 0.438,
-        "draw_probability": 0.245,
-        "expected_points": 1.557,
-        "difficulty": 2,
-        "schedule_ep": 1.464
-      },
-      {
-        "matchday": 33,
-        "opponent": "Hannover 96",
-        "is_home": true,
-        "win_probability": 0.403,
-        "draw_probability": 0.251,
-        "expected_points": 1.459,
-        "difficulty": 3,
-        "schedule_ep": 1.362
-      },
-      {
-        "matchday": 34,
-        "opponent": "Energie Cottbus",
-        "is_home": false,
-        "win_probability": 0.436,
-        "draw_probability": 0.236,
-        "expected_points": 1.544,
-        "difficulty": 2,
-        "schedule_ep": 1.446
+        "schedule_ep": 1.539
       }
     ],
     "SpVgg Greuther Fürth": [
@@ -12322,11 +11022,11 @@
         "matchday": 14,
         "opponent": "1. FC Kaiserslautern",
         "is_home": false,
-        "win_probability": 0.226,
-        "draw_probability": 0.218,
-        "expected_points": 0.896,
+        "win_probability": 0.237,
+        "draw_probability": 0.22,
+        "expected_points": 0.932,
         "difficulty": 4,
-        "schedule_ep": 1.166
+        "schedule_ep": 1.205
       },
       {
         "matchday": 15,
@@ -12334,7 +11034,7 @@
         "is_home": true,
         "win_probability": 0.216,
         "draw_probability": 0.185,
-        "expected_points": 0.834,
+        "expected_points": 0.833,
         "difficulty": 4,
         "schedule_ep": 1.135
       },
@@ -12343,7 +11043,7 @@
         "opponent": "SV Darmstadt 98",
         "is_home": false,
         "win_probability": 0.255,
-        "draw_probability": 0.213,
+        "draw_probability": 0.212,
         "expected_points": 0.978,
         "difficulty": 4,
         "schedule_ep": 1.267
@@ -12352,21 +11052,21 @@
         "matchday": 17,
         "opponent": "Karlsruher SC",
         "is_home": true,
-        "win_probability": 0.409,
+        "win_probability": 0.423,
         "draw_probability": 0.213,
-        "expected_points": 1.44,
-        "difficulty": 3,
-        "schedule_ep": 1.743
+        "expected_points": 1.483,
+        "difficulty": 2,
+        "schedule_ep": 1.784
       },
       {
         "matchday": 18,
         "opponent": "FC St. Pauli",
         "is_home": true,
-        "win_probability": 0.335,
+        "win_probability": 0.345,
         "draw_probability": 0.234,
-        "expected_points": 1.239,
+        "expected_points": 1.269,
         "difficulty": 3,
-        "schedule_ep": 1.52
+        "schedule_ep": 1.55
       },
       {
         "matchday": 19,
@@ -12384,7 +11084,7 @@
         "is_home": true,
         "win_probability": 0.39,
         "draw_probability": 0.215,
-        "expected_points": 1.384,
+        "expected_points": 1.385,
         "difficulty": 3,
         "schedule_ep": 1.688
       },
@@ -12404,7 +11104,7 @@
         "is_home": true,
         "win_probability": 0.323,
         "draw_probability": 0.236,
-        "expected_points": 1.207,
+        "expected_points": 1.206,
         "difficulty": 3,
         "schedule_ep": 1.484
       },
@@ -12422,11 +11122,11 @@
         "matchday": 24,
         "opponent": "Hertha BSC",
         "is_home": true,
-        "win_probability": 0.237,
-        "draw_probability": 0.214,
-        "expected_points": 0.925,
+        "win_probability": 0.225,
+        "draw_probability": 0.21,
+        "expected_points": 0.885,
         "difficulty": 4,
-        "schedule_ep": 1.204
+        "schedule_ep": 1.163
       },
       {
         "matchday": 25,
@@ -12442,41 +11142,41 @@
         "matchday": 26,
         "opponent": "VfL Osnabrück",
         "is_home": true,
-        "win_probability": 0.368,
-        "draw_probability": 0.234,
-        "expected_points": 1.337,
+        "win_probability": 0.376,
+        "draw_probability": 0.238,
+        "expected_points": 1.366,
         "difficulty": 3,
-        "schedule_ep": 1.618
+        "schedule_ep": 1.641
       },
       {
         "matchday": 27,
         "opponent": "Holstein Kiel",
         "is_home": false,
-        "win_probability": 0.294,
-        "draw_probability": 0.234,
-        "expected_points": 1.117,
+        "win_probability": 0.282,
+        "draw_probability": 0.231,
+        "expected_points": 1.077,
         "difficulty": 4,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.354
       },
       {
         "matchday": 28,
         "opponent": "Dynamo Dresden",
         "is_home": true,
-        "win_probability": 0.344,
+        "win_probability": 0.34,
         "draw_probability": 0.218,
-        "expected_points": 1.25,
+        "expected_points": 1.237,
         "difficulty": 3,
-        "schedule_ep": 1.552
+        "schedule_ep": 1.539
       },
       {
         "matchday": 29,
         "opponent": "Hannover 96",
         "is_home": true,
-        "win_probability": 0.284,
-        "draw_probability": 0.217,
-        "expected_points": 1.069,
+        "win_probability": 0.28,
+        "draw_probability": 0.218,
+        "expected_points": 1.059,
         "difficulty": 4,
-        "schedule_ep": 1.362
+        "schedule_ep": 1.351
       },
       {
         "matchday": 30,
@@ -12484,7 +11184,7 @@
         "is_home": false,
         "win_probability": 0.244,
         "draw_probability": 0.205,
-        "expected_points": 0.939,
+        "expected_points": 0.938,
         "difficulty": 4,
         "schedule_ep": 1.232
       },
@@ -12492,11 +11192,11 @@
         "matchday": 31,
         "opponent": "1. FC Kaiserslautern",
         "is_home": true,
-        "win_probability": 0.29,
-        "draw_probability": 0.233,
-        "expected_points": 1.104,
-        "difficulty": 4,
-        "schedule_ep": 1.38
+        "win_probability": 0.303,
+        "draw_probability": 0.235,
+        "expected_points": 1.143,
+        "difficulty": 3,
+        "schedule_ep": 1.42
       },
       {
         "matchday": 32,
@@ -12522,11 +11222,11 @@
         "matchday": 34,
         "opponent": "Karlsruher SC",
         "is_home": false,
-        "win_probability": 0.326,
-        "draw_probability": 0.21,
-        "expected_points": 1.188,
+        "win_probability": 0.339,
+        "draw_probability": 0.211,
+        "expected_points": 1.23,
         "difficulty": 3,
-        "schedule_ep": 1.499
+        "schedule_ep": 1.541
       }
     ],
     "DSC Arminia Bielefeld": [
@@ -12544,28 +11244,28 @@
         "matchday": 14,
         "opponent": "Dynamo Dresden",
         "is_home": true,
-        "win_probability": 0.457,
-        "draw_probability": 0.222,
-        "expected_points": 1.594,
+        "win_probability": 0.453,
+        "draw_probability": 0.223,
+        "expected_points": 1.581,
         "difficulty": 2,
-        "schedule_ep": 1.552
+        "schedule_ep": 1.539
       },
       {
         "matchday": 15,
         "opponent": "1. FC Kaiserslautern",
         "is_home": true,
-        "win_probability": 0.39,
-        "draw_probability": 0.247,
-        "expected_points": 1.417,
+        "win_probability": 0.404,
+        "draw_probability": 0.246,
+        "expected_points": 1.457,
         "difficulty": 3,
-        "schedule_ep": 1.38
+        "schedule_ep": 1.42
       },
       {
         "matchday": 16,
         "opponent": "VfL Wolfsburg",
         "is_home": false,
         "win_probability": 0.246,
-        "draw_probability": 0.201,
+        "draw_probability": 0.2,
         "expected_points": 0.938,
         "difficulty": 4,
         "schedule_ep": 0.909
@@ -12574,21 +11274,21 @@
         "matchday": 17,
         "opponent": "Hannover 96",
         "is_home": true,
-        "win_probability": 0.389,
-        "draw_probability": 0.233,
-        "expected_points": 1.4,
+        "win_probability": 0.384,
+        "draw_probability": 0.235,
+        "expected_points": 1.388,
         "difficulty": 3,
-        "schedule_ep": 1.362
+        "schedule_ep": 1.351
       },
       {
         "matchday": 18,
         "opponent": "Karlsruher SC",
         "is_home": true,
-        "win_probability": 0.527,
-        "draw_probability": 0.207,
-        "expected_points": 1.788,
+        "win_probability": 0.542,
+        "draw_probability": 0.204,
+        "expected_points": 1.829,
         "difficulty": 2,
-        "schedule_ep": 1.743
+        "schedule_ep": 1.784
       },
       {
         "matchday": 19,
@@ -12596,7 +11296,7 @@
         "is_home": false,
         "win_probability": 0.422,
         "draw_probability": 0.221,
-        "expected_points": 1.486,
+        "expected_points": 1.487,
         "difficulty": 2,
         "schedule_ep": 1.446
       },
@@ -12614,11 +11314,11 @@
         "matchday": 21,
         "opponent": "FC St. Pauli",
         "is_home": false,
-        "win_probability": 0.364,
+        "win_probability": 0.374,
         "draw_probability": 0.243,
-        "expected_points": 1.334,
+        "expected_points": 1.364,
         "difficulty": 3,
-        "schedule_ep": 1.299
+        "schedule_ep": 1.328
       },
       {
         "matchday": 22,
@@ -12654,28 +11354,28 @@
         "matchday": 25,
         "opponent": "VfL Osnabrück",
         "is_home": false,
-        "win_probability": 0.397,
-        "draw_probability": 0.241,
-        "expected_points": 1.431,
+        "win_probability": 0.404,
+        "draw_probability": 0.245,
+        "expected_points": 1.458,
         "difficulty": 3,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.421
       },
       {
         "matchday": 26,
         "opponent": "Hertha BSC",
         "is_home": true,
-        "win_probability": 0.333,
-        "draw_probability": 0.239,
-        "expected_points": 1.238,
+        "win_probability": 0.319,
+        "draw_probability": 0.237,
+        "expected_points": 1.195,
         "difficulty": 3,
-        "schedule_ep": 1.204
+        "schedule_ep": 1.163
       },
       {
         "matchday": 27,
         "opponent": "Eintracht Braunschweig",
         "is_home": false,
         "win_probability": 0.435,
-        "draw_probability": 0.24,
+        "draw_probability": 0.239,
         "expected_points": 1.544,
         "difficulty": 2,
         "schedule_ep": 1.505
@@ -12684,11 +11384,11 @@
         "matchday": 28,
         "opponent": "Holstein Kiel",
         "is_home": true,
-        "win_probability": 0.47,
-        "draw_probability": 0.241,
-        "expected_points": 1.652,
+        "win_probability": 0.457,
+        "draw_probability": 0.242,
+        "expected_points": 1.612,
         "difficulty": 2,
-        "schedule_ep": 1.612
+        "schedule_ep": 1.572
       },
       {
         "matchday": 29,
@@ -12706,7 +11406,7 @@
         "is_home": true,
         "win_probability": 0.55,
         "draw_probability": 0.205,
-        "expected_points": 1.856,
+        "expected_points": 1.857,
         "difficulty": 1,
         "schedule_ep": 1.812
       },
@@ -12714,21 +11414,21 @@
         "matchday": 31,
         "opponent": "Dynamo Dresden",
         "is_home": false,
-        "win_probability": 0.376,
+        "win_probability": 0.371,
         "draw_probability": 0.226,
-        "expected_points": 1.352,
+        "expected_points": 1.34,
         "difficulty": 3,
-        "schedule_ep": 1.315
+        "schedule_ep": 1.302
       },
       {
         "matchday": 32,
         "opponent": "1. FC Kaiserslautern",
         "is_home": false,
-        "win_probability": 0.318,
+        "win_probability": 0.331,
         "draw_probability": 0.245,
-        "expected_points": 1.198,
+        "expected_points": 1.238,
         "difficulty": 3,
-        "schedule_ep": 1.166
+        "schedule_ep": 1.205
       },
       {
         "matchday": 33,
@@ -12736,463 +11436,231 @@
         "is_home": true,
         "win_probability": 0.319,
         "draw_probability": 0.214,
-        "expected_points": 1.171,
-        "difficulty": 3,
-        "schedule_ep": 1.135
-      },
-      {
-        "matchday": 34,
-        "opponent": "Hannover 96",
-        "is_home": false,
-        "win_probability": 0.314,
-        "draw_probability": 0.229,
         "expected_points": 1.17,
         "difficulty": 3,
-        "schedule_ep": 1.137
-      }
-    ],
-    "VfL Osnabrück": [
-      {
-        "matchday": 13,
-        "opponent": "Hannover 96",
-        "is_home": true,
-        "win_probability": 0.33,
-        "draw_probability": 0.243,
-        "expected_points": 1.233,
-        "difficulty": 3,
-        "schedule_ep": 1.362
-      },
-      {
-        "matchday": 14,
-        "opponent": "Energie Cottbus",
-        "is_home": false,
-        "win_probability": 0.358,
-        "draw_probability": 0.232,
-        "expected_points": 1.306,
-        "difficulty": 3,
-        "schedule_ep": 1.446
-      },
-      {
-        "matchday": 15,
-        "opponent": "FC St. Pauli",
-        "is_home": true,
-        "win_probability": 0.377,
-        "draw_probability": 0.255,
-        "expected_points": 1.388,
-        "difficulty": 3,
-        "schedule_ep": 1.52
-      },
-      {
-        "matchday": 16,
-        "opponent": "1. FC Nürnberg",
-        "is_home": false,
-        "win_probability": 0.259,
-        "draw_probability": 0.233,
-        "expected_points": 1.011,
-        "difficulty": 4,
-        "schedule_ep": 1.127
-      },
-      {
-        "matchday": 17,
-        "opponent": "SV Darmstadt 98",
-        "is_home": true,
-        "win_probability": 0.372,
-        "draw_probability": 0.246,
-        "expected_points": 1.361,
-        "difficulty": 3,
-        "schedule_ep": 1.496
-      },
-      {
-        "matchday": 18,
-        "opponent": "1. FC Heidenheim 1846",
-        "is_home": true,
-        "win_probability": 0.389,
-        "draw_probability": 0.229,
-        "expected_points": 1.395,
-        "difficulty": 3,
-        "schedule_ep": 1.54
-      },
-      {
-        "matchday": 19,
-        "opponent": "1. FC Magdeburg",
-        "is_home": false,
-        "win_probability": 0.283,
-        "draw_probability": 0.224,
-        "expected_points": 1.072,
-        "difficulty": 4,
-        "schedule_ep": 1.199
-      },
-      {
-        "matchday": 20,
-        "opponent": "VfL Bochum",
-        "is_home": true,
-        "win_probability": 0.366,
-        "draw_probability": 0.259,
-        "expected_points": 1.355,
-        "difficulty": 3,
-        "schedule_ep": 1.484
-      },
-      {
-        "matchday": 21,
-        "opponent": "Eintracht Braunschweig",
-        "is_home": false,
-        "win_probability": 0.373,
-        "draw_probability": 0.254,
-        "expected_points": 1.373,
-        "difficulty": 3,
-        "schedule_ep": 1.505
-      },
-      {
-        "matchday": 22,
-        "opponent": "Hertha BSC",
-        "is_home": false,
-        "win_probability": 0.22,
-        "draw_probability": 0.229,
-        "expected_points": 0.889,
-        "difficulty": 4,
-        "schedule_ep": 0.993
-      },
-      {
-        "matchday": 23,
-        "opponent": "Holstein Kiel",
-        "is_home": true,
-        "win_probability": 0.407,
-        "draw_probability": 0.259,
-        "expected_points": 1.479,
-        "difficulty": 3,
-        "schedule_ep": 1.612
-      },
-      {
-        "matchday": 24,
-        "opponent": "Dynamo Dresden",
-        "is_home": false,
-        "win_probability": 0.317,
-        "draw_probability": 0.234,
-        "expected_points": 1.184,
-        "difficulty": 3,
-        "schedule_ep": 1.315
-      },
-      {
-        "matchday": 25,
-        "opponent": "DSC Arminia Bielefeld",
-        "is_home": true,
-        "win_probability": 0.362,
-        "draw_probability": 0.241,
-        "expected_points": 1.328,
-        "difficulty": 3,
-        "schedule_ep": 1.464
-      },
-      {
-        "matchday": 26,
-        "opponent": "SpVgg Greuther Fürth",
-        "is_home": false,
-        "win_probability": 0.398,
-        "draw_probability": 0.234,
-        "expected_points": 1.429,
-        "difficulty": 3,
-        "schedule_ep": 1.573
-      },
-      {
-        "matchday": 27,
-        "opponent": "VfL Wolfsburg",
-        "is_home": true,
-        "win_probability": 0.265,
-        "draw_probability": 0.216,
-        "expected_points": 1.011,
-        "difficulty": 4,
         "schedule_ep": 1.135
       },
       {
-        "matchday": 28,
-        "opponent": "1. FC Kaiserslautern",
-        "is_home": false,
-        "win_probability": 0.268,
-        "draw_probability": 0.25,
-        "expected_points": 1.054,
-        "difficulty": 4,
-        "schedule_ep": 1.166
-      },
-      {
-        "matchday": 29,
-        "opponent": "Karlsruher SC",
-        "is_home": true,
-        "win_probability": 0.456,
-        "draw_probability": 0.227,
-        "expected_points": 1.593,
-        "difficulty": 2,
-        "schedule_ep": 1.743
-      },
-      {
-        "matchday": 30,
+        "matchday": 34,
         "opponent": "Hannover 96",
         "is_home": false,
-        "win_probability": 0.263,
-        "draw_probability": 0.232,
-        "expected_points": 1.02,
-        "difficulty": 4,
-        "schedule_ep": 1.137
-      },
-      {
-        "matchday": 31,
-        "opponent": "Energie Cottbus",
-        "is_home": true,
-        "win_probability": 0.437,
-        "draw_probability": 0.231,
-        "expected_points": 1.54,
-        "difficulty": 2,
-        "schedule_ep": 1.688
-      },
-      {
-        "matchday": 32,
-        "opponent": "FC St. Pauli",
-        "is_home": false,
-        "win_probability": 0.308,
-        "draw_probability": 0.252,
-        "expected_points": 1.177,
+        "win_probability": 0.31,
+        "draw_probability": 0.23,
+        "expected_points": 1.159,
         "difficulty": 3,
-        "schedule_ep": 1.299
-      },
-      {
-        "matchday": 33,
-        "opponent": "1. FC Nürnberg",
-        "is_home": true,
-        "win_probability": 0.326,
-        "draw_probability": 0.244,
-        "expected_points": 1.222,
-        "difficulty": 3,
-        "schedule_ep": 1.351
-      },
-      {
-        "matchday": 34,
-        "opponent": "SV Darmstadt 98",
-        "is_home": false,
-        "win_probability": 0.301,
-        "draw_probability": 0.241,
-        "expected_points": 1.143,
-        "difficulty": 3,
-        "schedule_ep": 1.267
+        "schedule_ep": 1.127
       }
     ],
-    "Hannover 96": [
-      {
-        "matchday": 13,
-        "opponent": "VfL Osnabrück",
-        "is_home": false,
-        "win_probability": 0.427,
-        "draw_probability": 0.243,
-        "expected_points": 1.525,
-        "difficulty": 2,
-        "schedule_ep": 1.394
-      },
+    "1. FC Kaiserslautern": [
       {
         "matchday": 14,
-        "opponent": "Hertha BSC",
+        "opponent": "SpVgg Greuther Fürth",
         "is_home": true,
-        "win_probability": 0.363,
-        "draw_probability": 0.244,
-        "expected_points": 1.332,
-        "difficulty": 3,
-        "schedule_ep": 1.204
+        "win_probability": 0.542,
+        "draw_probability": 0.22,
+        "expected_points": 1.847,
+        "difficulty": 2,
+        "schedule_ep": 1.812
       },
       {
         "matchday": 15,
-        "opponent": "Holstein Kiel",
-        "is_home": false,
-        "win_probability": 0.424,
-        "draw_probability": 0.249,
-        "expected_points": 1.521,
-        "difficulty": 2,
-        "schedule_ep": 1.394
-      },
-      {
-        "matchday": 16,
-        "opponent": "1. FC Kaiserslautern",
-        "is_home": true,
-        "win_probability": 0.419,
-        "draw_probability": 0.25,
-        "expected_points": 1.508,
-        "difficulty": 3,
-        "schedule_ep": 1.38
-      },
-      {
-        "matchday": 17,
         "opponent": "DSC Arminia Bielefeld",
         "is_home": false,
-        "win_probability": 0.378,
-        "draw_probability": 0.233,
-        "expected_points": 1.367,
+        "win_probability": 0.35,
+        "draw_probability": 0.246,
+        "expected_points": 1.296,
         "difficulty": 3,
         "schedule_ep": 1.232
       },
       {
-        "matchday": 18,
+        "matchday": 16,
+        "opponent": "Hannover 96",
+        "is_home": false,
+        "win_probability": 0.315,
+        "draw_probability": 0.249,
+        "expected_points": 1.194,
+        "difficulty": 3,
+        "schedule_ep": 1.127
+      },
+      {
+        "matchday": 17,
         "opponent": "Energie Cottbus",
         "is_home": true,
-        "win_probability": 0.54,
-        "draw_probability": 0.209,
-        "expected_points": 1.828,
+        "win_probability": 0.501,
+        "draw_probability": 0.228,
+        "expected_points": 1.731,
         "difficulty": 2,
         "schedule_ep": 1.688
       },
       {
-        "matchday": 19,
+        "matchday": 18,
         "opponent": "VfL Wolfsburg",
+        "is_home": true,
+        "win_probability": 0.325,
+        "draw_probability": 0.232,
+        "expected_points": 1.207,
+        "difficulty": 3,
+        "schedule_ep": 1.135
+      },
+      {
+        "matchday": 19,
+        "opponent": "Karlsruher SC",
         "is_home": false,
-        "win_probability": 0.276,
-        "draw_probability": 0.211,
-        "expected_points": 1.039,
-        "difficulty": 4,
-        "schedule_ep": 0.909
+        "win_probability": 0.454,
+        "draw_probability": 0.232,
+        "expected_points": 1.593,
+        "difficulty": 2,
+        "schedule_ep": 1.541
       },
       {
         "matchday": 20,
-        "opponent": "SV Darmstadt 98",
+        "opponent": "FC St. Pauli",
         "is_home": true,
-        "win_probability": 0.466,
-        "draw_probability": 0.232,
-        "expected_points": 1.631,
+        "win_probability": 0.446,
+        "draw_probability": 0.256,
+        "expected_points": 1.594,
         "difficulty": 2,
-        "schedule_ep": 1.496
+        "schedule_ep": 1.55
       },
       {
         "matchday": 21,
-        "opponent": "Karlsruher SC",
+        "opponent": "SV Darmstadt 98",
         "is_home": false,
-        "win_probability": 0.475,
-        "draw_probability": 0.218,
-        "expected_points": 1.642,
-        "difficulty": 2,
-        "schedule_ep": 1.499
-      },
-      {
-        "matchday": 22,
-        "opponent": "1. FC Nürnberg",
-        "is_home": true,
-        "win_probability": 0.416,
-        "draw_probability": 0.237,
-        "expected_points": 1.484,
-        "difficulty": 3,
-        "schedule_ep": 1.351
-      },
-      {
-        "matchday": 23,
-        "opponent": "VfL Bochum",
-        "is_home": false,
-        "win_probability": 0.381,
-        "draw_probability": 0.25,
-        "expected_points": 1.393,
+        "win_probability": 0.359,
+        "draw_probability": 0.252,
+        "expected_points": 1.328,
         "difficulty": 3,
         "schedule_ep": 1.267
       },
       {
-        "matchday": 24,
+        "matchday": 22,
         "opponent": "1. FC Magdeburg",
         "is_home": true,
-        "win_probability": 0.453,
-        "draw_probability": 0.222,
-        "expected_points": 1.58,
-        "difficulty": 2,
+        "win_probability": 0.419,
+        "draw_probability": 0.237,
+        "expected_points": 1.495,
+        "difficulty": 3,
         "schedule_ep": 1.438
       },
       {
-        "matchday": 25,
-        "opponent": "FC St. Pauli",
-        "is_home": false,
-        "win_probability": 0.394,
-        "draw_probability": 0.246,
-        "expected_points": 1.427,
-        "difficulty": 3,
-        "schedule_ep": 1.299
-      },
-      {
-        "matchday": 26,
+        "matchday": 23,
         "opponent": "Eintracht Braunschweig",
-        "is_home": true,
-        "win_probability": 0.544,
-        "draw_probability": 0.225,
-        "expected_points": 1.856,
-        "difficulty": 2,
-        "schedule_ep": 1.728
-      },
-      {
-        "matchday": 27,
-        "opponent": "Dynamo Dresden",
         "is_home": false,
-        "win_probability": 0.408,
-        "draw_probability": 0.229,
-        "expected_points": 1.453,
-        "difficulty": 3,
-        "schedule_ep": 1.315
+        "win_probability": 0.432,
+        "draw_probability": 0.257,
+        "expected_points": 1.552,
+        "difficulty": 2,
+        "schedule_ep": 1.505
       },
       {
-        "matchday": 28,
+        "matchday": 24,
         "opponent": "1. FC Heidenheim 1846",
         "is_home": true,
-        "win_probability": 0.49,
-        "draw_probability": 0.215,
-        "expected_points": 1.684,
+        "win_probability": 0.454,
+        "draw_probability": 0.231,
+        "expected_points": 1.593,
         "difficulty": 2,
         "schedule_ep": 1.54
       },
       {
+        "matchday": 25,
+        "opponent": "VfL Bochum",
+        "is_home": false,
+        "win_probability": 0.353,
+        "draw_probability": 0.265,
+        "expected_points": 1.324,
+        "difficulty": 3,
+        "schedule_ep": 1.267
+      },
+      {
+        "matchday": 26,
+        "opponent": "1. FC Nürnberg",
+        "is_home": true,
+        "win_probability": 0.385,
+        "draw_probability": 0.252,
+        "expected_points": 1.408,
+        "difficulty": 3,
+        "schedule_ep": 1.351
+      },
+      {
+        "matchday": 27,
+        "opponent": "Hertha BSC",
+        "is_home": false,
+        "win_probability": 0.26,
+        "draw_probability": 0.246,
+        "expected_points": 1.025,
+        "difficulty": 4,
+        "schedule_ep": 0.954
+      },
+      {
+        "matchday": 28,
+        "opponent": "VfL Osnabrück",
+        "is_home": true,
+        "win_probability": 0.475,
+        "draw_probability": 0.255,
+        "expected_points": 1.679,
+        "difficulty": 2,
+        "schedule_ep": 1.641
+      },
+      {
         "matchday": 29,
+        "opponent": "Dynamo Dresden",
+        "is_home": false,
+        "win_probability": 0.374,
+        "draw_probability": 0.243,
+        "expected_points": 1.364,
+        "difficulty": 3,
+        "schedule_ep": 1.302
+      },
+      {
+        "matchday": 30,
+        "opponent": "Holstein Kiel",
+        "is_home": true,
+        "win_probability": 0.451,
+        "draw_probability": 0.26,
+        "expected_points": 1.613,
+        "difficulty": 2,
+        "schedule_ep": 1.572
+      },
+      {
+        "matchday": 31,
         "opponent": "SpVgg Greuther Fürth",
         "is_home": false,
-        "win_probability": 0.499,
-        "draw_probability": 0.217,
-        "expected_points": 1.713,
+        "win_probability": 0.463,
+        "draw_probability": 0.235,
+        "expected_points": 1.622,
         "difficulty": 2,
         "schedule_ep": 1.573
       },
       {
-        "matchday": 30,
-        "opponent": "VfL Osnabrück",
-        "is_home": true,
-        "win_probability": 0.505,
-        "draw_probability": 0.232,
-        "expected_points": 1.748,
-        "difficulty": 2,
-        "schedule_ep": 1.618
-      },
-      {
-        "matchday": 31,
-        "opponent": "Hertha BSC",
-        "is_home": false,
-        "win_probability": 0.292,
-        "draw_probability": 0.238,
-        "expected_points": 1.114,
-        "difficulty": 4,
-        "schedule_ep": 0.993
-      },
-      {
         "matchday": 32,
-        "opponent": "Holstein Kiel",
+        "opponent": "DSC Arminia Bielefeld",
         "is_home": true,
-        "win_probability": 0.5,
-        "draw_probability": 0.239,
-        "expected_points": 1.739,
+        "win_probability": 0.424,
+        "draw_probability": 0.245,
+        "expected_points": 1.517,
         "difficulty": 2,
-        "schedule_ep": 1.612
+        "schedule_ep": 1.464
       },
       {
         "matchday": 33,
-        "opponent": "1. FC Kaiserslautern",
-        "is_home": false,
-        "win_probability": 0.347,
-        "draw_probability": 0.251,
-        "expected_points": 1.29,
+        "opponent": "Hannover 96",
+        "is_home": true,
+        "win_probability": 0.385,
+        "draw_probability": 0.252,
+        "expected_points": 1.408,
         "difficulty": 3,
-        "schedule_ep": 1.166
+        "schedule_ep": 1.351
       },
       {
         "matchday": 34,
-        "opponent": "DSC Arminia Bielefeld",
-        "is_home": true,
-        "win_probability": 0.457,
-        "draw_probability": 0.229,
-        "expected_points": 1.601,
+        "opponent": "Energie Cottbus",
+        "is_home": false,
+        "win_probability": 0.422,
+        "draw_probability": 0.237,
+        "expected_points": 1.502,
         "difficulty": 2,
-        "schedule_ep": 1.464
+        "schedule_ep": 1.446
       }
     ],
     "1. FC Nürnberg": [
@@ -13200,7 +11668,7 @@
         "matchday": 14,
         "opponent": "VfL Bochum",
         "is_home": true,
-        "win_probability": 0.458,
+        "win_probability": 0.459,
         "draw_probability": 0.246,
         "expected_points": 1.621,
         "difficulty": 2,
@@ -13220,37 +11688,37 @@
         "matchday": 16,
         "opponent": "VfL Osnabrück",
         "is_home": true,
-        "win_probability": 0.507,
-        "draw_probability": 0.233,
-        "expected_points": 1.755,
+        "win_probability": 0.514,
+        "draw_probability": 0.235,
+        "expected_points": 1.776,
         "difficulty": 2,
-        "schedule_ep": 1.618
+        "schedule_ep": 1.641
       },
       {
         "matchday": 17,
         "opponent": "Hertha BSC",
         "is_home": false,
-        "win_probability": 0.295,
-        "draw_probability": 0.24,
-        "expected_points": 1.126,
+        "win_probability": 0.283,
+        "draw_probability": 0.237,
+        "expected_points": 1.085,
         "difficulty": 4,
-        "schedule_ep": 0.993
+        "schedule_ep": 0.954
       },
       {
         "matchday": 18,
         "opponent": "Dynamo Dresden",
         "is_home": false,
-        "win_probability": 0.411,
+        "win_probability": 0.407,
         "draw_probability": 0.23,
-        "expected_points": 1.463,
+        "expected_points": 1.451,
         "difficulty": 3,
-        "schedule_ep": 1.315
+        "schedule_ep": 1.302
       },
       {
         "matchday": 19,
         "opponent": "SpVgg Greuther Fürth",
         "is_home": true,
-        "win_probability": 0.584,
+        "win_probability": 0.585,
         "draw_probability": 0.201,
         "expected_points": 1.954,
         "difficulty": 1,
@@ -13262,7 +11730,7 @@
         "is_home": false,
         "win_probability": 0.381,
         "draw_probability": 0.235,
-        "expected_points": 1.377,
+        "expected_points": 1.378,
         "difficulty": 3,
         "schedule_ep": 1.232
       },
@@ -13270,31 +11738,31 @@
         "matchday": 21,
         "opponent": "Holstein Kiel",
         "is_home": true,
-        "win_probability": 0.502,
-        "draw_probability": 0.24,
-        "expected_points": 1.746,
+        "win_probability": 0.488,
+        "draw_probability": 0.242,
+        "expected_points": 1.707,
         "difficulty": 2,
-        "schedule_ep": 1.612
+        "schedule_ep": 1.572
       },
       {
         "matchday": 22,
         "opponent": "Hannover 96",
         "is_home": false,
-        "win_probability": 0.347,
-        "draw_probability": 0.237,
-        "expected_points": 1.278,
+        "win_probability": 0.343,
+        "draw_probability": 0.238,
+        "expected_points": 1.267,
         "difficulty": 3,
-        "schedule_ep": 1.137
+        "schedule_ep": 1.127
       },
       {
         "matchday": 23,
         "opponent": "Karlsruher SC",
         "is_home": true,
-        "win_probability": 0.562,
-        "draw_probability": 0.204,
-        "expected_points": 1.89,
+        "win_probability": 0.577,
+        "draw_probability": 0.2,
+        "expected_points": 1.93,
         "difficulty": 1,
-        "schedule_ep": 1.743
+        "schedule_ep": 1.784
       },
       {
         "matchday": 24,
@@ -13320,21 +11788,21 @@
         "matchday": 26,
         "opponent": "1. FC Kaiserslautern",
         "is_home": false,
-        "win_probability": 0.349,
-        "draw_probability": 0.253,
-        "expected_points": 1.301,
+        "win_probability": 0.363,
+        "draw_probability": 0.252,
+        "expected_points": 1.34,
         "difficulty": 3,
-        "schedule_ep": 1.166
+        "schedule_ep": 1.205
       },
       {
         "matchday": 27,
         "opponent": "FC St. Pauli",
         "is_home": true,
-        "win_probability": 0.472,
-        "draw_probability": 0.241,
-        "expected_points": 1.658,
+        "win_probability": 0.483,
+        "draw_probability": 0.239,
+        "expected_points": 1.688,
         "difficulty": 2,
-        "schedule_ep": 1.52
+        "schedule_ep": 1.55
       },
       {
         "matchday": 28,
@@ -13371,7 +11839,7 @@
         "opponent": "VfL Bochum",
         "is_home": false,
         "win_probability": 0.384,
-        "draw_probability": 0.252,
+        "draw_probability": 0.251,
         "expected_points": 1.403,
         "difficulty": 3,
         "schedule_ep": 1.267
@@ -13380,7 +11848,7 @@
         "matchday": 32,
         "opponent": "1. FC Magdeburg",
         "is_home": true,
-        "win_probability": 0.455,
+        "win_probability": 0.456,
         "draw_probability": 0.223,
         "expected_points": 1.59,
         "difficulty": 2,
@@ -13390,21 +11858,21 @@
         "matchday": 33,
         "opponent": "VfL Osnabrück",
         "is_home": false,
-        "win_probability": 0.43,
-        "draw_probability": 0.244,
-        "expected_points": 1.534,
+        "win_probability": 0.437,
+        "draw_probability": 0.247,
+        "expected_points": 1.558,
         "difficulty": 2,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.421
       },
       {
         "matchday": 34,
         "opponent": "Hertha BSC",
         "is_home": true,
-        "win_probability": 0.366,
-        "draw_probability": 0.246,
-        "expected_points": 1.343,
+        "win_probability": 0.352,
+        "draw_probability": 0.245,
+        "expected_points": 1.301,
         "difficulty": 3,
-        "schedule_ep": 1.204
+        "schedule_ep": 1.163
       }
     ],
     "VfL Bochum": [
@@ -13442,21 +11910,21 @@
         "matchday": 17,
         "opponent": "Holstein Kiel",
         "is_home": false,
-        "win_probability": 0.373,
-        "draw_probability": 0.266,
-        "expected_points": 1.386,
+        "win_probability": 0.361,
+        "draw_probability": 0.265,
+        "expected_points": 1.348,
         "difficulty": 3,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.354
       },
       {
         "matchday": 18,
         "opponent": "Hertha BSC",
         "is_home": false,
-        "win_probability": 0.254,
-        "draw_probability": 0.244,
-        "expected_points": 1.005,
+        "win_probability": 0.242,
+        "draw_probability": 0.241,
+        "expected_points": 0.968,
         "difficulty": 4,
-        "schedule_ep": 0.993
+        "schedule_ep": 0.954
       },
       {
         "matchday": 19,
@@ -13472,21 +11940,21 @@
         "matchday": 20,
         "opponent": "VfL Osnabrück",
         "is_home": false,
-        "win_probability": 0.376,
-        "draw_probability": 0.259,
-        "expected_points": 1.386,
+        "win_probability": 0.383,
+        "draw_probability": 0.263,
+        "expected_points": 1.411,
         "difficulty": 3,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.421
       },
       {
         "matchday": 21,
         "opponent": "Dynamo Dresden",
         "is_home": true,
-        "win_probability": 0.433,
+        "win_probability": 0.428,
         "draw_probability": 0.24,
-        "expected_points": 1.537,
+        "expected_points": 1.525,
         "difficulty": 2,
-        "schedule_ep": 1.552
+        "schedule_ep": 1.539
       },
       {
         "matchday": 22,
@@ -13502,11 +11970,11 @@
         "matchday": 23,
         "opponent": "Hannover 96",
         "is_home": true,
-        "win_probability": 0.369,
-        "draw_probability": 0.25,
-        "expected_points": 1.357,
+        "win_probability": 0.365,
+        "draw_probability": 0.251,
+        "expected_points": 1.345,
         "difficulty": 3,
-        "schedule_ep": 1.362
+        "schedule_ep": 1.351
       },
       {
         "matchday": 24,
@@ -13522,11 +11990,11 @@
         "matchday": 25,
         "opponent": "1. FC Kaiserslautern",
         "is_home": true,
-        "win_probability": 0.369,
-        "draw_probability": 0.266,
-        "expected_points": 1.373,
+        "win_probability": 0.382,
+        "draw_probability": 0.265,
+        "expected_points": 1.411,
         "difficulty": 3,
-        "schedule_ep": 1.38
+        "schedule_ep": 1.42
       },
       {
         "matchday": 26,
@@ -13552,21 +12020,21 @@
         "matchday": 28,
         "opponent": "Karlsruher SC",
         "is_home": false,
-        "win_probability": 0.418,
-        "draw_probability": 0.234,
-        "expected_points": 1.488,
-        "difficulty": 3,
-        "schedule_ep": 1.499
+        "win_probability": 0.431,
+        "draw_probability": 0.233,
+        "expected_points": 1.527,
+        "difficulty": 2,
+        "schedule_ep": 1.541
       },
       {
         "matchday": 29,
         "opponent": "FC St. Pauli",
         "is_home": true,
-        "win_probability": 0.415,
-        "draw_probability": 0.259,
-        "expected_points": 1.505,
-        "difficulty": 3,
-        "schedule_ep": 1.52
+        "win_probability": 0.425,
+        "draw_probability": 0.258,
+        "expected_points": 1.534,
+        "difficulty": 2,
+        "schedule_ep": 1.55
       },
       {
         "matchday": 30,
@@ -13574,7 +12042,7 @@
         "is_home": false,
         "win_probability": 0.339,
         "draw_probability": 0.25,
-        "expected_points": 1.266,
+        "expected_points": 1.267,
         "difficulty": 3,
         "schedule_ep": 1.267
       },
@@ -13583,7 +12051,7 @@
         "opponent": "1. FC Nürnberg",
         "is_home": true,
         "win_probability": 0.365,
-        "draw_probability": 0.252,
+        "draw_probability": 0.251,
         "expected_points": 1.345,
         "difficulty": 3,
         "schedule_ep": 1.351
@@ -13612,11 +12080,647 @@
         "matchday": 34,
         "opponent": "Holstein Kiel",
         "is_home": true,
-        "win_probability": 0.444,
-        "draw_probability": 0.261,
-        "expected_points": 1.593,
+        "win_probability": 0.431,
+        "draw_probability": 0.262,
+        "expected_points": 1.555,
         "difficulty": 2,
-        "schedule_ep": 1.612
+        "schedule_ep": 1.572
+      }
+    ],
+    "Dynamo Dresden": [
+      {
+        "matchday": 14,
+        "opponent": "DSC Arminia Bielefeld",
+        "is_home": false,
+        "win_probability": 0.324,
+        "draw_probability": 0.223,
+        "expected_points": 1.196,
+        "difficulty": 3,
+        "schedule_ep": 1.232
+      },
+      {
+        "matchday": 15,
+        "opponent": "Energie Cottbus",
+        "is_home": true,
+        "win_probability": 0.484,
+        "draw_probability": 0.212,
+        "expected_points": 1.664,
+        "difficulty": 2,
+        "schedule_ep": 1.688
+      },
+      {
+        "matchday": 16,
+        "opponent": "Karlsruher SC",
+        "is_home": false,
+        "win_probability": 0.432,
+        "draw_probability": 0.215,
+        "expected_points": 1.512,
+        "difficulty": 2,
+        "schedule_ep": 1.541
+      },
+      {
+        "matchday": 17,
+        "opponent": "VfL Wolfsburg",
+        "is_home": true,
+        "win_probability": 0.296,
+        "draw_probability": 0.207,
+        "expected_points": 1.095,
+        "difficulty": 4,
+        "schedule_ep": 1.135
+      },
+      {
+        "matchday": 18,
+        "opponent": "1. FC Nürnberg",
+        "is_home": true,
+        "win_probability": 0.363,
+        "draw_probability": 0.23,
+        "expected_points": 1.319,
+        "difficulty": 3,
+        "schedule_ep": 1.351
+      },
+      {
+        "matchday": 19,
+        "opponent": "SV Darmstadt 98",
+        "is_home": false,
+        "win_probability": 0.335,
+        "draw_probability": 0.228,
+        "expected_points": 1.233,
+        "difficulty": 3,
+        "schedule_ep": 1.267
+      },
+      {
+        "matchday": 20,
+        "opponent": "1. FC Heidenheim 1846",
+        "is_home": true,
+        "win_probability": 0.432,
+        "draw_probability": 0.214,
+        "expected_points": 1.511,
+        "difficulty": 2,
+        "schedule_ep": 1.54
+      },
+      {
+        "matchday": 21,
+        "opponent": "VfL Bochum",
+        "is_home": false,
+        "win_probability": 0.331,
+        "draw_probability": 0.24,
+        "expected_points": 1.234,
+        "difficulty": 3,
+        "schedule_ep": 1.267
+      },
+      {
+        "matchday": 22,
+        "opponent": "Eintracht Braunschweig",
+        "is_home": true,
+        "win_probability": 0.493,
+        "draw_probability": 0.229,
+        "expected_points": 1.709,
+        "difficulty": 2,
+        "schedule_ep": 1.728
+      },
+      {
+        "matchday": 23,
+        "opponent": "Hertha BSC",
+        "is_home": false,
+        "win_probability": 0.233,
+        "draw_probability": 0.216,
+        "expected_points": 0.914,
+        "difficulty": 4,
+        "schedule_ep": 0.954
+      },
+      {
+        "matchday": 24,
+        "opponent": "VfL Osnabrück",
+        "is_home": true,
+        "win_probability": 0.461,
+        "draw_probability": 0.236,
+        "expected_points": 1.62,
+        "difficulty": 2,
+        "schedule_ep": 1.641
+      },
+      {
+        "matchday": 25,
+        "opponent": "1. FC Magdeburg",
+        "is_home": false,
+        "win_probability": 0.316,
+        "draw_probability": 0.214,
+        "expected_points": 1.16,
+        "difficulty": 3,
+        "schedule_ep": 1.199
+      },
+      {
+        "matchday": 26,
+        "opponent": "Holstein Kiel",
+        "is_home": true,
+        "win_probability": 0.436,
+        "draw_probability": 0.241,
+        "expected_points": 1.549,
+        "difficulty": 2,
+        "schedule_ep": 1.572
+      },
+      {
+        "matchday": 27,
+        "opponent": "Hannover 96",
+        "is_home": true,
+        "win_probability": 0.363,
+        "draw_probability": 0.23,
+        "expected_points": 1.319,
+        "difficulty": 3,
+        "schedule_ep": 1.351
+      },
+      {
+        "matchday": 28,
+        "opponent": "SpVgg Greuther Fürth",
+        "is_home": false,
+        "win_probability": 0.443,
+        "draw_probability": 0.218,
+        "expected_points": 1.545,
+        "difficulty": 2,
+        "schedule_ep": 1.573
+      },
+      {
+        "matchday": 29,
+        "opponent": "1. FC Kaiserslautern",
+        "is_home": true,
+        "win_probability": 0.383,
+        "draw_probability": 0.243,
+        "expected_points": 1.392,
+        "difficulty": 3,
+        "schedule_ep": 1.42
+      },
+      {
+        "matchday": 30,
+        "opponent": "FC St. Pauli",
+        "is_home": false,
+        "win_probability": 0.353,
+        "draw_probability": 0.238,
+        "expected_points": 1.296,
+        "difficulty": 3,
+        "schedule_ep": 1.328
+      },
+      {
+        "matchday": 31,
+        "opponent": "DSC Arminia Bielefeld",
+        "is_home": true,
+        "win_probability": 0.403,
+        "draw_probability": 0.226,
+        "expected_points": 1.434,
+        "difficulty": 3,
+        "schedule_ep": 1.464
+      },
+      {
+        "matchday": 32,
+        "opponent": "Energie Cottbus",
+        "is_home": false,
+        "win_probability": 0.399,
+        "draw_probability": 0.218,
+        "expected_points": 1.414,
+        "difficulty": 3,
+        "schedule_ep": 1.446
+      },
+      {
+        "matchday": 33,
+        "opponent": "Karlsruher SC",
+        "is_home": true,
+        "win_probability": 0.519,
+        "draw_probability": 0.205,
+        "expected_points": 1.763,
+        "difficulty": 2,
+        "schedule_ep": 1.784
+      },
+      {
+        "matchday": 34,
+        "opponent": "VfL Wolfsburg",
+        "is_home": false,
+        "win_probability": 0.225,
+        "draw_probability": 0.191,
+        "expected_points": 0.866,
+        "difficulty": 4,
+        "schedule_ep": 0.909
+      }
+    ],
+    "VfL Osnabrück": [
+      {
+        "matchday": 14,
+        "opponent": "Energie Cottbus",
+        "is_home": false,
+        "win_probability": 0.347,
+        "draw_probability": 0.236,
+        "expected_points": 1.275,
+        "difficulty": 3,
+        "schedule_ep": 1.446
+      },
+      {
+        "matchday": 15,
+        "opponent": "FC St. Pauli",
+        "is_home": true,
+        "win_probability": 0.375,
+        "draw_probability": 0.259,
+        "expected_points": 1.385,
+        "difficulty": 3,
+        "schedule_ep": 1.55
+      },
+      {
+        "matchday": 16,
+        "opponent": "1. FC Nürnberg",
+        "is_home": false,
+        "win_probability": 0.251,
+        "draw_probability": 0.235,
+        "expected_points": 0.988,
+        "difficulty": 4,
+        "schedule_ep": 1.127
+      },
+      {
+        "matchday": 17,
+        "opponent": "SV Darmstadt 98",
+        "is_home": true,
+        "win_probability": 0.36,
+        "draw_probability": 0.25,
+        "expected_points": 1.33,
+        "difficulty": 3,
+        "schedule_ep": 1.496
+      },
+      {
+        "matchday": 18,
+        "opponent": "1. FC Heidenheim 1846",
+        "is_home": true,
+        "win_probability": 0.376,
+        "draw_probability": 0.233,
+        "expected_points": 1.362,
+        "difficulty": 3,
+        "schedule_ep": 1.54
+      },
+      {
+        "matchday": 19,
+        "opponent": "1. FC Magdeburg",
+        "is_home": false,
+        "win_probability": 0.273,
+        "draw_probability": 0.226,
+        "expected_points": 1.046,
+        "difficulty": 4,
+        "schedule_ep": 1.199
+      },
+      {
+        "matchday": 20,
+        "opponent": "VfL Bochum",
+        "is_home": true,
+        "win_probability": 0.354,
+        "draw_probability": 0.263,
+        "expected_points": 1.326,
+        "difficulty": 3,
+        "schedule_ep": 1.484
+      },
+      {
+        "matchday": 21,
+        "opponent": "Eintracht Braunschweig",
+        "is_home": false,
+        "win_probability": 0.362,
+        "draw_probability": 0.259,
+        "expected_points": 1.343,
+        "difficulty": 3,
+        "schedule_ep": 1.505
+      },
+      {
+        "matchday": 22,
+        "opponent": "Hertha BSC",
+        "is_home": false,
+        "win_probability": 0.203,
+        "draw_probability": 0.226,
+        "expected_points": 0.834,
+        "difficulty": 4,
+        "schedule_ep": 0.954
+      },
+      {
+        "matchday": 23,
+        "opponent": "Holstein Kiel",
+        "is_home": true,
+        "win_probability": 0.382,
+        "draw_probability": 0.264,
+        "expected_points": 1.409,
+        "difficulty": 3,
+        "schedule_ep": 1.572
+      },
+      {
+        "matchday": 24,
+        "opponent": "Dynamo Dresden",
+        "is_home": false,
+        "win_probability": 0.303,
+        "draw_probability": 0.236,
+        "expected_points": 1.144,
+        "difficulty": 3,
+        "schedule_ep": 1.302
+      },
+      {
+        "matchday": 25,
+        "opponent": "DSC Arminia Bielefeld",
+        "is_home": true,
+        "win_probability": 0.351,
+        "draw_probability": 0.245,
+        "expected_points": 1.297,
+        "difficulty": 3,
+        "schedule_ep": 1.464
+      },
+      {
+        "matchday": 26,
+        "opponent": "SpVgg Greuther Fürth",
+        "is_home": false,
+        "win_probability": 0.386,
+        "draw_probability": 0.238,
+        "expected_points": 1.396,
+        "difficulty": 3,
+        "schedule_ep": 1.573
+      },
+      {
+        "matchday": 27,
+        "opponent": "VfL Wolfsburg",
+        "is_home": true,
+        "win_probability": 0.256,
+        "draw_probability": 0.218,
+        "expected_points": 0.987,
+        "difficulty": 4,
+        "schedule_ep": 1.135
+      },
+      {
+        "matchday": 28,
+        "opponent": "1. FC Kaiserslautern",
+        "is_home": false,
+        "win_probability": 0.271,
+        "draw_probability": 0.255,
+        "expected_points": 1.066,
+        "difficulty": 4,
+        "schedule_ep": 1.205
+      },
+      {
+        "matchday": 29,
+        "opponent": "Karlsruher SC",
+        "is_home": true,
+        "win_probability": 0.456,
+        "draw_probability": 0.23,
+        "expected_points": 1.597,
+        "difficulty": 2,
+        "schedule_ep": 1.784
+      },
+      {
+        "matchday": 30,
+        "opponent": "Hannover 96",
+        "is_home": false,
+        "win_probability": 0.251,
+        "draw_probability": 0.235,
+        "expected_points": 0.988,
+        "difficulty": 4,
+        "schedule_ep": 1.127
+      },
+      {
+        "matchday": 31,
+        "opponent": "Energie Cottbus",
+        "is_home": true,
+        "win_probability": 0.423,
+        "draw_probability": 0.235,
+        "expected_points": 1.505,
+        "difficulty": 2,
+        "schedule_ep": 1.688
+      },
+      {
+        "matchday": 32,
+        "opponent": "FC St. Pauli",
+        "is_home": false,
+        "win_probability": 0.307,
+        "draw_probability": 0.255,
+        "expected_points": 1.177,
+        "difficulty": 3,
+        "schedule_ep": 1.328
+      },
+      {
+        "matchday": 33,
+        "opponent": "1. FC Nürnberg",
+        "is_home": true,
+        "win_probability": 0.316,
+        "draw_probability": 0.247,
+        "expected_points": 1.194,
+        "difficulty": 3,
+        "schedule_ep": 1.351
+      },
+      {
+        "matchday": 34,
+        "opponent": "SV Darmstadt 98",
+        "is_home": false,
+        "win_probability": 0.291,
+        "draw_probability": 0.244,
+        "expected_points": 1.117,
+        "difficulty": 4,
+        "schedule_ep": 1.267
+      }
+    ],
+    "FC St. Pauli": [
+      {
+        "matchday": 14,
+        "opponent": "1. FC Heidenheim 1846",
+        "is_home": true,
+        "win_probability": 0.412,
+        "draw_probability": 0.23,
+        "expected_points": 1.465,
+        "difficulty": 3,
+        "schedule_ep": 1.54
+      },
+      {
+        "matchday": 15,
+        "opponent": "VfL Osnabrück",
+        "is_home": false,
+        "win_probability": 0.365,
+        "draw_probability": 0.259,
+        "expected_points": 1.355,
+        "difficulty": 3,
+        "schedule_ep": 1.421
+      },
+      {
+        "matchday": 16,
+        "opponent": "Hertha BSC",
+        "is_home": true,
+        "win_probability": 0.287,
+        "draw_probability": 0.247,
+        "expected_points": 1.109,
+        "difficulty": 4,
+        "schedule_ep": 1.163
+      },
+      {
+        "matchday": 17,
+        "opponent": "Eintracht Braunschweig",
+        "is_home": false,
+        "win_probability": 0.393,
+        "draw_probability": 0.255,
+        "expected_points": 1.436,
+        "difficulty": 3,
+        "schedule_ep": 1.505
+      },
+      {
+        "matchday": 18,
+        "opponent": "SpVgg Greuther Fürth",
+        "is_home": false,
+        "win_probability": 0.421,
+        "draw_probability": 0.234,
+        "expected_points": 1.497,
+        "difficulty": 2,
+        "schedule_ep": 1.573
+      },
+      {
+        "matchday": 19,
+        "opponent": "Holstein Kiel",
+        "is_home": true,
+        "win_probability": 0.414,
+        "draw_probability": 0.26,
+        "expected_points": 1.501,
+        "difficulty": 3,
+        "schedule_ep": 1.572
+      },
+      {
+        "matchday": 20,
+        "opponent": "1. FC Kaiserslautern",
+        "is_home": false,
+        "win_probability": 0.298,
+        "draw_probability": 0.256,
+        "expected_points": 1.15,
+        "difficulty": 4,
+        "schedule_ep": 1.205
+      },
+      {
+        "matchday": 21,
+        "opponent": "DSC Arminia Bielefeld",
+        "is_home": true,
+        "win_probability": 0.384,
+        "draw_probability": 0.243,
+        "expected_points": 1.394,
+        "difficulty": 3,
+        "schedule_ep": 1.464
+      },
+      {
+        "matchday": 22,
+        "opponent": "VfL Wolfsburg",
+        "is_home": false,
+        "win_probability": 0.22,
+        "draw_probability": 0.205,
+        "expected_points": 0.864,
+        "difficulty": 4,
+        "schedule_ep": 0.909
+      },
+      {
+        "matchday": 23,
+        "opponent": "Energie Cottbus",
+        "is_home": true,
+        "win_probability": 0.459,
+        "draw_probability": 0.23,
+        "expected_points": 1.608,
+        "difficulty": 2,
+        "schedule_ep": 1.688
+      },
+      {
+        "matchday": 24,
+        "opponent": "Karlsruher SC",
+        "is_home": false,
+        "win_probability": 0.411,
+        "draw_probability": 0.231,
+        "expected_points": 1.465,
+        "difficulty": 3,
+        "schedule_ep": 1.541
+      },
+      {
+        "matchday": 25,
+        "opponent": "Hannover 96",
+        "is_home": true,
+        "win_probability": 0.346,
+        "draw_probability": 0.247,
+        "expected_points": 1.286,
+        "difficulty": 3,
+        "schedule_ep": 1.351
+      },
+      {
+        "matchday": 26,
+        "opponent": "SV Darmstadt 98",
+        "is_home": true,
+        "win_probability": 0.393,
+        "draw_probability": 0.247,
+        "expected_points": 1.425,
+        "difficulty": 3,
+        "schedule_ep": 1.496
+      },
+      {
+        "matchday": 27,
+        "opponent": "1. FC Nürnberg",
+        "is_home": false,
+        "win_probability": 0.278,
+        "draw_probability": 0.239,
+        "expected_points": 1.073,
+        "difficulty": 4,
+        "schedule_ep": 1.127
+      },
+      {
+        "matchday": 28,
+        "opponent": "1. FC Magdeburg",
+        "is_home": true,
+        "win_probability": 0.378,
+        "draw_probability": 0.234,
+        "expected_points": 1.367,
+        "difficulty": 3,
+        "schedule_ep": 1.438
+      },
+      {
+        "matchday": 29,
+        "opponent": "VfL Bochum",
+        "is_home": false,
+        "win_probability": 0.317,
+        "draw_probability": 0.258,
+        "expected_points": 1.208,
+        "difficulty": 3,
+        "schedule_ep": 1.267
+      },
+      {
+        "matchday": 30,
+        "opponent": "Dynamo Dresden",
+        "is_home": true,
+        "win_probability": 0.409,
+        "draw_probability": 0.238,
+        "expected_points": 1.466,
+        "difficulty": 3,
+        "schedule_ep": 1.539
+      },
+      {
+        "matchday": 31,
+        "opponent": "1. FC Heidenheim 1846",
+        "is_home": false,
+        "win_probability": 0.334,
+        "draw_probability": 0.228,
+        "expected_points": 1.23,
+        "difficulty": 3,
+        "schedule_ep": 1.295
+      },
+      {
+        "matchday": 32,
+        "opponent": "VfL Osnabrück",
+        "is_home": true,
+        "win_probability": 0.437,
+        "draw_probability": 0.255,
+        "expected_points": 1.567,
+        "difficulty": 2,
+        "schedule_ep": 1.641
+      },
+      {
+        "matchday": 33,
+        "opponent": "Hertha BSC",
+        "is_home": false,
+        "win_probability": 0.226,
+        "draw_probability": 0.232,
+        "expected_points": 0.911,
+        "difficulty": 4,
+        "schedule_ep": 0.954
+      },
+      {
+        "matchday": 34,
+        "opponent": "Eintracht Braunschweig",
+        "is_home": true,
+        "win_probability": 0.467,
+        "draw_probability": 0.248,
+        "expected_points": 1.651,
+        "difficulty": 2,
+        "schedule_ep": 1.728
       }
     ],
     "1. FC Heidenheim 1846": [
@@ -13624,11 +12728,11 @@
         "matchday": 14,
         "opponent": "FC St. Pauli",
         "is_home": false,
-        "win_probability": 0.348,
+        "win_probability": 0.358,
         "draw_probability": 0.23,
-        "expected_points": 1.275,
+        "expected_points": 1.305,
         "difficulty": 3,
-        "schedule_ep": 1.299
+        "schedule_ep": 1.328
       },
       {
         "matchday": 15,
@@ -13664,31 +12768,31 @@
         "matchday": 18,
         "opponent": "VfL Osnabrück",
         "is_home": false,
-        "win_probability": 0.382,
-        "draw_probability": 0.229,
-        "expected_points": 1.375,
+        "win_probability": 0.391,
+        "draw_probability": 0.233,
+        "expected_points": 1.405,
         "difficulty": 3,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.421
       },
       {
         "matchday": 19,
         "opponent": "Hertha BSC",
         "is_home": true,
-        "win_probability": 0.316,
-        "draw_probability": 0.225,
-        "expected_points": 1.174,
+        "win_probability": 0.302,
+        "draw_probability": 0.223,
+        "expected_points": 1.13,
         "difficulty": 3,
-        "schedule_ep": 1.204
+        "schedule_ep": 1.163
       },
       {
         "matchday": 20,
         "opponent": "Dynamo Dresden",
         "is_home": false,
-        "win_probability": 0.358,
+        "win_probability": 0.354,
         "draw_probability": 0.214,
-        "expected_points": 1.288,
+        "expected_points": 1.275,
         "difficulty": 3,
-        "schedule_ep": 1.315
+        "schedule_ep": 1.302
       },
       {
         "matchday": 21,
@@ -13704,11 +12808,11 @@
         "matchday": 22,
         "opponent": "Holstein Kiel",
         "is_home": false,
-        "win_probability": 0.38,
+        "win_probability": 0.366,
         "draw_probability": 0.235,
-        "expected_points": 1.377,
+        "expected_points": 1.334,
         "difficulty": 3,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.354
       },
       {
         "matchday": 23,
@@ -13724,11 +12828,11 @@
         "matchday": 24,
         "opponent": "1. FC Kaiserslautern",
         "is_home": false,
-        "win_probability": 0.302,
-        "draw_probability": 0.23,
-        "expected_points": 1.135,
+        "win_probability": 0.315,
+        "draw_probability": 0.231,
+        "expected_points": 1.176,
         "difficulty": 3,
-        "schedule_ep": 1.166
+        "schedule_ep": 1.205
       },
       {
         "matchday": 25,
@@ -13754,21 +12858,21 @@
         "matchday": 27,
         "opponent": "Karlsruher SC",
         "is_home": true,
-        "win_probability": 0.514,
-        "draw_probability": 0.2,
-        "expected_points": 1.743,
+        "win_probability": 0.53,
+        "draw_probability": 0.197,
+        "expected_points": 1.787,
         "difficulty": 2,
-        "schedule_ep": 1.743
+        "schedule_ep": 1.784
       },
       {
         "matchday": 28,
         "opponent": "Hannover 96",
         "is_home": false,
-        "win_probability": 0.296,
+        "win_probability": 0.292,
         "draw_probability": 0.215,
-        "expected_points": 1.101,
+        "expected_points": 1.091,
         "difficulty": 4,
-        "schedule_ep": 1.137
+        "schedule_ep": 1.127
       },
       {
         "matchday": 29,
@@ -13794,11 +12898,11 @@
         "matchday": 31,
         "opponent": "FC St. Pauli",
         "is_home": true,
-        "win_probability": 0.427,
-        "draw_probability": 0.23,
-        "expected_points": 1.51,
+        "win_probability": 0.438,
+        "draw_probability": 0.228,
+        "expected_points": 1.542,
         "difficulty": 2,
-        "schedule_ep": 1.52
+        "schedule_ep": 1.55
       },
       {
         "matchday": 32,
@@ -13831,6 +12935,854 @@
         "schedule_ep": 1.438
       }
     ],
+    "Hannover 96": [
+      {
+        "matchday": 14,
+        "opponent": "Hertha BSC",
+        "is_home": true,
+        "win_probability": 0.352,
+        "draw_probability": 0.245,
+        "expected_points": 1.301,
+        "difficulty": 3,
+        "schedule_ep": 1.163
+      },
+      {
+        "matchday": 15,
+        "opponent": "Holstein Kiel",
+        "is_home": false,
+        "win_probability": 0.413,
+        "draw_probability": 0.251,
+        "expected_points": 1.49,
+        "difficulty": 3,
+        "schedule_ep": 1.354
+      },
+      {
+        "matchday": 16,
+        "opponent": "1. FC Kaiserslautern",
+        "is_home": true,
+        "win_probability": 0.436,
+        "draw_probability": 0.249,
+        "expected_points": 1.557,
+        "difficulty": 2,
+        "schedule_ep": 1.42
+      },
+      {
+        "matchday": 17,
+        "opponent": "DSC Arminia Bielefeld",
+        "is_home": false,
+        "win_probability": 0.381,
+        "draw_probability": 0.235,
+        "expected_points": 1.378,
+        "difficulty": 3,
+        "schedule_ep": 1.232
+      },
+      {
+        "matchday": 18,
+        "opponent": "Energie Cottbus",
+        "is_home": true,
+        "win_probability": 0.542,
+        "draw_probability": 0.21,
+        "expected_points": 1.836,
+        "difficulty": 2,
+        "schedule_ep": 1.688
+      },
+      {
+        "matchday": 19,
+        "opponent": "VfL Wolfsburg",
+        "is_home": false,
+        "win_probability": 0.279,
+        "draw_probability": 0.213,
+        "expected_points": 1.051,
+        "difficulty": 4,
+        "schedule_ep": 0.909
+      },
+      {
+        "matchday": 20,
+        "opponent": "SV Darmstadt 98",
+        "is_home": true,
+        "win_probability": 0.469,
+        "draw_probability": 0.233,
+        "expected_points": 1.639,
+        "difficulty": 2,
+        "schedule_ep": 1.496
+      },
+      {
+        "matchday": 21,
+        "opponent": "Karlsruher SC",
+        "is_home": false,
+        "win_probability": 0.492,
+        "draw_probability": 0.217,
+        "expected_points": 1.693,
+        "difficulty": 2,
+        "schedule_ep": 1.541
+      },
+      {
+        "matchday": 22,
+        "opponent": "1. FC Nürnberg",
+        "is_home": true,
+        "win_probability": 0.419,
+        "draw_probability": 0.238,
+        "expected_points": 1.494,
+        "difficulty": 3,
+        "schedule_ep": 1.351
+      },
+      {
+        "matchday": 23,
+        "opponent": "VfL Bochum",
+        "is_home": false,
+        "win_probability": 0.384,
+        "draw_probability": 0.251,
+        "expected_points": 1.403,
+        "difficulty": 3,
+        "schedule_ep": 1.267
+      },
+      {
+        "matchday": 24,
+        "opponent": "1. FC Magdeburg",
+        "is_home": true,
+        "win_probability": 0.456,
+        "draw_probability": 0.223,
+        "expected_points": 1.59,
+        "difficulty": 2,
+        "schedule_ep": 1.438
+      },
+      {
+        "matchday": 25,
+        "opponent": "FC St. Pauli",
+        "is_home": false,
+        "win_probability": 0.407,
+        "draw_probability": 0.247,
+        "expected_points": 1.467,
+        "difficulty": 3,
+        "schedule_ep": 1.328
+      },
+      {
+        "matchday": 26,
+        "opponent": "Eintracht Braunschweig",
+        "is_home": true,
+        "win_probability": 0.546,
+        "draw_probability": 0.226,
+        "expected_points": 1.863,
+        "difficulty": 2,
+        "schedule_ep": 1.728
+      },
+      {
+        "matchday": 27,
+        "opponent": "Dynamo Dresden",
+        "is_home": false,
+        "win_probability": 0.407,
+        "draw_probability": 0.23,
+        "expected_points": 1.451,
+        "difficulty": 3,
+        "schedule_ep": 1.302
+      },
+      {
+        "matchday": 28,
+        "opponent": "1. FC Heidenheim 1846",
+        "is_home": true,
+        "win_probability": 0.493,
+        "draw_probability": 0.215,
+        "expected_points": 1.693,
+        "difficulty": 2,
+        "schedule_ep": 1.54
+      },
+      {
+        "matchday": 29,
+        "opponent": "SpVgg Greuther Fürth",
+        "is_home": false,
+        "win_probability": 0.501,
+        "draw_probability": 0.218,
+        "expected_points": 1.722,
+        "difficulty": 2,
+        "schedule_ep": 1.573
+      },
+      {
+        "matchday": 30,
+        "opponent": "VfL Osnabrück",
+        "is_home": true,
+        "win_probability": 0.514,
+        "draw_probability": 0.235,
+        "expected_points": 1.776,
+        "difficulty": 2,
+        "schedule_ep": 1.641
+      },
+      {
+        "matchday": 31,
+        "opponent": "Hertha BSC",
+        "is_home": false,
+        "win_probability": 0.283,
+        "draw_probability": 0.237,
+        "expected_points": 1.085,
+        "difficulty": 4,
+        "schedule_ep": 0.954
+      },
+      {
+        "matchday": 32,
+        "opponent": "Holstein Kiel",
+        "is_home": true,
+        "win_probability": 0.488,
+        "draw_probability": 0.242,
+        "expected_points": 1.707,
+        "difficulty": 2,
+        "schedule_ep": 1.572
+      },
+      {
+        "matchday": 33,
+        "opponent": "1. FC Kaiserslautern",
+        "is_home": false,
+        "win_probability": 0.363,
+        "draw_probability": 0.252,
+        "expected_points": 1.34,
+        "difficulty": 3,
+        "schedule_ep": 1.205
+      },
+      {
+        "matchday": 34,
+        "opponent": "DSC Arminia Bielefeld",
+        "is_home": true,
+        "win_probability": 0.46,
+        "draw_probability": 0.23,
+        "expected_points": 1.611,
+        "difficulty": 2,
+        "schedule_ep": 1.464
+      }
+    ],
+    "Hertha BSC": [
+      {
+        "matchday": 14,
+        "opponent": "Hannover 96",
+        "is_home": false,
+        "win_probability": 0.403,
+        "draw_probability": 0.245,
+        "expected_points": 1.454,
+        "difficulty": 3,
+        "schedule_ep": 1.127
+      },
+      {
+        "matchday": 15,
+        "opponent": "SV Darmstadt 98",
+        "is_home": true,
+        "win_probability": 0.53,
+        "draw_probability": 0.227,
+        "expected_points": 1.818,
+        "difficulty": 2,
+        "schedule_ep": 1.496
+      },
+      {
+        "matchday": 16,
+        "opponent": "FC St. Pauli",
+        "is_home": false,
+        "win_probability": 0.466,
+        "draw_probability": 0.247,
+        "expected_points": 1.645,
+        "difficulty": 2,
+        "schedule_ep": 1.328
+      },
+      {
+        "matchday": 17,
+        "opponent": "1. FC Nürnberg",
+        "is_home": true,
+        "win_probability": 0.48,
+        "draw_probability": 0.237,
+        "expected_points": 1.678,
+        "difficulty": 2,
+        "schedule_ep": 1.351
+      },
+      {
+        "matchday": 18,
+        "opponent": "VfL Bochum",
+        "is_home": true,
+        "win_probability": 0.517,
+        "draw_probability": 0.241,
+        "expected_points": 1.792,
+        "difficulty": 2,
+        "schedule_ep": 1.484
+      },
+      {
+        "matchday": 19,
+        "opponent": "1. FC Heidenheim 1846",
+        "is_home": false,
+        "win_probability": 0.475,
+        "draw_probability": 0.223,
+        "expected_points": 1.648,
+        "difficulty": 2,
+        "schedule_ep": 1.295
+      },
+      {
+        "matchday": 20,
+        "opponent": "Eintracht Braunschweig",
+        "is_home": true,
+        "win_probability": 0.603,
+        "draw_probability": 0.214,
+        "expected_points": 2.023,
+        "difficulty": 1,
+        "schedule_ep": 1.728
+      },
+      {
+        "matchday": 21,
+        "opponent": "1. FC Magdeburg",
+        "is_home": false,
+        "win_probability": 0.439,
+        "draw_probability": 0.23,
+        "expected_points": 1.546,
+        "difficulty": 2,
+        "schedule_ep": 1.199
+      },
+      {
+        "matchday": 22,
+        "opponent": "VfL Osnabrück",
+        "is_home": true,
+        "win_probability": 0.571,
+        "draw_probability": 0.226,
+        "expected_points": 1.94,
+        "difficulty": 1,
+        "schedule_ep": 1.641
+      },
+      {
+        "matchday": 23,
+        "opponent": "Dynamo Dresden",
+        "is_home": true,
+        "win_probability": 0.552,
+        "draw_probability": 0.216,
+        "expected_points": 1.87,
+        "difficulty": 1,
+        "schedule_ep": 1.539
+      },
+      {
+        "matchday": 24,
+        "opponent": "SpVgg Greuther Fürth",
+        "is_home": false,
+        "win_probability": 0.565,
+        "draw_probability": 0.21,
+        "expected_points": 1.906,
+        "difficulty": 1,
+        "schedule_ep": 1.573
+      },
+      {
+        "matchday": 25,
+        "opponent": "Holstein Kiel",
+        "is_home": true,
+        "win_probability": 0.546,
+        "draw_probability": 0.234,
+        "expected_points": 1.873,
+        "difficulty": 2,
+        "schedule_ep": 1.572
+      },
+      {
+        "matchday": 26,
+        "opponent": "DSC Arminia Bielefeld",
+        "is_home": false,
+        "win_probability": 0.444,
+        "draw_probability": 0.237,
+        "expected_points": 1.568,
+        "difficulty": 2,
+        "schedule_ep": 1.232
+      },
+      {
+        "matchday": 27,
+        "opponent": "1. FC Kaiserslautern",
+        "is_home": true,
+        "win_probability": 0.494,
+        "draw_probability": 0.246,
+        "expected_points": 1.729,
+        "difficulty": 2,
+        "schedule_ep": 1.42
+      },
+      {
+        "matchday": 28,
+        "opponent": "VfL Wolfsburg",
+        "is_home": false,
+        "win_probability": 0.341,
+        "draw_probability": 0.226,
+        "expected_points": 1.25,
+        "difficulty": 3,
+        "schedule_ep": 0.909
+      },
+      {
+        "matchday": 29,
+        "opponent": "Energie Cottbus",
+        "is_home": true,
+        "win_probability": 0.605,
+        "draw_probability": 0.198,
+        "expected_points": 2.013,
+        "difficulty": 1,
+        "schedule_ep": 1.688
+      },
+      {
+        "matchday": 30,
+        "opponent": "Karlsruher SC",
+        "is_home": false,
+        "win_probability": 0.557,
+        "draw_probability": 0.209,
+        "expected_points": 1.881,
+        "difficulty": 1,
+        "schedule_ep": 1.541
+      },
+      {
+        "matchday": 31,
+        "opponent": "Hannover 96",
+        "is_home": true,
+        "win_probability": 0.48,
+        "draw_probability": 0.237,
+        "expected_points": 1.678,
+        "difficulty": 2,
+        "schedule_ep": 1.351
+      },
+      {
+        "matchday": 32,
+        "opponent": "SV Darmstadt 98",
+        "is_home": false,
+        "win_probability": 0.452,
+        "draw_probability": 0.241,
+        "expected_points": 1.596,
+        "difficulty": 2,
+        "schedule_ep": 1.267
+      },
+      {
+        "matchday": 33,
+        "opponent": "FC St. Pauli",
+        "is_home": true,
+        "win_probability": 0.542,
+        "draw_probability": 0.232,
+        "expected_points": 1.858,
+        "difficulty": 2,
+        "schedule_ep": 1.55
+      },
+      {
+        "matchday": 34,
+        "opponent": "1. FC Nürnberg",
+        "is_home": false,
+        "win_probability": 0.403,
+        "draw_probability": 0.245,
+        "expected_points": 1.454,
+        "difficulty": 3,
+        "schedule_ep": 1.127
+      }
+    ],
+    "Karlsruher SC": [
+      {
+        "matchday": 14,
+        "opponent": "Holstein Kiel",
+        "is_home": true,
+        "win_probability": 0.365,
+        "draw_probability": 0.236,
+        "expected_points": 1.332,
+        "difficulty": 3,
+        "schedule_ep": 1.572
+      },
+      {
+        "matchday": 15,
+        "opponent": "Eintracht Braunschweig",
+        "is_home": false,
+        "win_probability": 0.342,
+        "draw_probability": 0.23,
+        "expected_points": 1.257,
+        "difficulty": 3,
+        "schedule_ep": 1.505
+      },
+      {
+        "matchday": 16,
+        "opponent": "Dynamo Dresden",
+        "is_home": true,
+        "win_probability": 0.353,
+        "draw_probability": 0.215,
+        "expected_points": 1.273,
+        "difficulty": 3,
+        "schedule_ep": 1.539
+      },
+      {
+        "matchday": 17,
+        "opponent": "SpVgg Greuther Fürth",
+        "is_home": false,
+        "win_probability": 0.364,
+        "draw_probability": 0.213,
+        "expected_points": 1.304,
+        "difficulty": 3,
+        "schedule_ep": 1.573
+      },
+      {
+        "matchday": 18,
+        "opponent": "DSC Arminia Bielefeld",
+        "is_home": false,
+        "win_probability": 0.254,
+        "draw_probability": 0.204,
+        "expected_points": 0.967,
+        "difficulty": 4,
+        "schedule_ep": 1.232
+      },
+      {
+        "matchday": 19,
+        "opponent": "1. FC Kaiserslautern",
+        "is_home": true,
+        "win_probability": 0.314,
+        "draw_probability": 0.232,
+        "expected_points": 1.175,
+        "difficulty": 3,
+        "schedule_ep": 1.42
+      },
+      {
+        "matchday": 20,
+        "opponent": "VfL Wolfsburg",
+        "is_home": false,
+        "win_probability": 0.163,
+        "draw_probability": 0.161,
+        "expected_points": 0.651,
+        "difficulty": 5,
+        "schedule_ep": 0.909
+      },
+      {
+        "matchday": 21,
+        "opponent": "Hannover 96",
+        "is_home": true,
+        "win_probability": 0.291,
+        "draw_probability": 0.217,
+        "expected_points": 1.09,
+        "difficulty": 4,
+        "schedule_ep": 1.351
+      },
+      {
+        "matchday": 22,
+        "opponent": "Energie Cottbus",
+        "is_home": false,
+        "win_probability": 0.321,
+        "draw_probability": 0.208,
+        "expected_points": 1.171,
+        "difficulty": 3,
+        "schedule_ep": 1.446
+      },
+      {
+        "matchday": 23,
+        "opponent": "1. FC Nürnberg",
+        "is_home": false,
+        "win_probability": 0.223,
+        "draw_probability": 0.2,
+        "expected_points": 0.87,
+        "difficulty": 4,
+        "schedule_ep": 1.127
+      },
+      {
+        "matchday": 24,
+        "opponent": "FC St. Pauli",
+        "is_home": true,
+        "win_probability": 0.357,
+        "draw_probability": 0.231,
+        "expected_points": 1.303,
+        "difficulty": 3,
+        "schedule_ep": 1.55
+      },
+      {
+        "matchday": 25,
+        "opponent": "SV Darmstadt 98",
+        "is_home": false,
+        "win_probability": 0.265,
+        "draw_probability": 0.211,
+        "expected_points": 1.007,
+        "difficulty": 4,
+        "schedule_ep": 1.267
+      },
+      {
+        "matchday": 26,
+        "opponent": "1. FC Magdeburg",
+        "is_home": true,
+        "win_probability": 0.318,
+        "draw_probability": 0.208,
+        "expected_points": 1.163,
+        "difficulty": 3,
+        "schedule_ep": 1.438
+      },
+      {
+        "matchday": 27,
+        "opponent": "1. FC Heidenheim 1846",
+        "is_home": false,
+        "win_probability": 0.273,
+        "draw_probability": 0.197,
+        "expected_points": 1.016,
+        "difficulty": 4,
+        "schedule_ep": 1.295
+      },
+      {
+        "matchday": 28,
+        "opponent": "VfL Bochum",
+        "is_home": true,
+        "win_probability": 0.335,
+        "draw_probability": 0.233,
+        "expected_points": 1.239,
+        "difficulty": 3,
+        "schedule_ep": 1.484
+      },
+      {
+        "matchday": 29,
+        "opponent": "VfL Osnabrück",
+        "is_home": false,
+        "win_probability": 0.314,
+        "draw_probability": 0.23,
+        "expected_points": 1.173,
+        "difficulty": 3,
+        "schedule_ep": 1.421
+      },
+      {
+        "matchday": 30,
+        "opponent": "Hertha BSC",
+        "is_home": true,
+        "win_probability": 0.234,
+        "draw_probability": 0.209,
+        "expected_points": 0.91,
+        "difficulty": 4,
+        "schedule_ep": 1.163
+      },
+      {
+        "matchday": 31,
+        "opponent": "Holstein Kiel",
+        "is_home": false,
+        "win_probability": 0.293,
+        "draw_probability": 0.229,
+        "expected_points": 1.107,
+        "difficulty": 4,
+        "schedule_ep": 1.354
+      },
+      {
+        "matchday": 32,
+        "opponent": "Eintracht Braunschweig",
+        "is_home": true,
+        "win_probability": 0.42,
+        "draw_probability": 0.23,
+        "expected_points": 1.491,
+        "difficulty": 2,
+        "schedule_ep": 1.728
+      },
+      {
+        "matchday": 33,
+        "opponent": "Dynamo Dresden",
+        "is_home": false,
+        "win_probability": 0.276,
+        "draw_probability": 0.205,
+        "expected_points": 1.032,
+        "difficulty": 4,
+        "schedule_ep": 1.302
+      },
+      {
+        "matchday": 34,
+        "opponent": "SpVgg Greuther Fürth",
+        "is_home": true,
+        "win_probability": 0.449,
+        "draw_probability": 0.211,
+        "expected_points": 1.559,
+        "difficulty": 2,
+        "schedule_ep": 1.812
+      }
+    ],
+    "Holstein Kiel": [
+      {
+        "matchday": 14,
+        "opponent": "Karlsruher SC",
+        "is_home": false,
+        "win_probability": 0.399,
+        "draw_probability": 0.236,
+        "expected_points": 1.432,
+        "difficulty": 3,
+        "schedule_ep": 1.541
+      },
+      {
+        "matchday": 15,
+        "opponent": "Hannover 96",
+        "is_home": true,
+        "win_probability": 0.336,
+        "draw_probability": 0.251,
+        "expected_points": 1.258,
+        "difficulty": 3,
+        "schedule_ep": 1.351
+      },
+      {
+        "matchday": 16,
+        "opponent": "Energie Cottbus",
+        "is_home": false,
+        "win_probability": 0.368,
+        "draw_probability": 0.238,
+        "expected_points": 1.343,
+        "difficulty": 3,
+        "schedule_ep": 1.446
+      },
+      {
+        "matchday": 17,
+        "opponent": "VfL Bochum",
+        "is_home": true,
+        "win_probability": 0.374,
+        "draw_probability": 0.265,
+        "expected_points": 1.387,
+        "difficulty": 3,
+        "schedule_ep": 1.484
+      },
+      {
+        "matchday": 18,
+        "opponent": "SV Darmstadt 98",
+        "is_home": true,
+        "win_probability": 0.381,
+        "draw_probability": 0.252,
+        "expected_points": 1.394,
+        "difficulty": 3,
+        "schedule_ep": 1.496
+      },
+      {
+        "matchday": 19,
+        "opponent": "FC St. Pauli",
+        "is_home": false,
+        "win_probability": 0.327,
+        "draw_probability": 0.26,
+        "expected_points": 1.239,
+        "difficulty": 3,
+        "schedule_ep": 1.328
+      },
+      {
+        "matchday": 20,
+        "opponent": "1. FC Magdeburg",
+        "is_home": true,
+        "win_probability": 0.366,
+        "draw_probability": 0.238,
+        "expected_points": 1.336,
+        "difficulty": 3,
+        "schedule_ep": 1.438
+      },
+      {
+        "matchday": 21,
+        "opponent": "1. FC Nürnberg",
+        "is_home": false,
+        "win_probability": 0.269,
+        "draw_probability": 0.242,
+        "expected_points": 1.05,
+        "difficulty": 4,
+        "schedule_ep": 1.127
+      },
+      {
+        "matchday": 22,
+        "opponent": "1. FC Heidenheim 1846",
+        "is_home": true,
+        "win_probability": 0.399,
+        "draw_probability": 0.235,
+        "expected_points": 1.431,
+        "difficulty": 3,
+        "schedule_ep": 1.54
+      },
+      {
+        "matchday": 23,
+        "opponent": "VfL Osnabrück",
+        "is_home": false,
+        "win_probability": 0.354,
+        "draw_probability": 0.264,
+        "expected_points": 1.327,
+        "difficulty": 3,
+        "schedule_ep": 1.421
+      },
+      {
+        "matchday": 24,
+        "opponent": "Eintracht Braunschweig",
+        "is_home": true,
+        "win_probability": 0.454,
+        "draw_probability": 0.255,
+        "expected_points": 1.616,
+        "difficulty": 2,
+        "schedule_ep": 1.728
+      },
+      {
+        "matchday": 25,
+        "opponent": "Hertha BSC",
+        "is_home": false,
+        "win_probability": 0.219,
+        "draw_probability": 0.234,
+        "expected_points": 0.892,
+        "difficulty": 4,
+        "schedule_ep": 0.954
+      },
+      {
+        "matchday": 26,
+        "opponent": "Dynamo Dresden",
+        "is_home": false,
+        "win_probability": 0.323,
+        "draw_probability": 0.241,
+        "expected_points": 1.211,
+        "difficulty": 3,
+        "schedule_ep": 1.302
+      },
+      {
+        "matchday": 27,
+        "opponent": "SpVgg Greuther Fürth",
+        "is_home": true,
+        "win_probability": 0.487,
+        "draw_probability": 0.231,
+        "expected_points": 1.692,
+        "difficulty": 2,
+        "schedule_ep": 1.812
+      },
+      {
+        "matchday": 28,
+        "opponent": "DSC Arminia Bielefeld",
+        "is_home": false,
+        "win_probability": 0.301,
+        "draw_probability": 0.242,
+        "expected_points": 1.146,
+        "difficulty": 3,
+        "schedule_ep": 1.232
+      },
+      {
+        "matchday": 29,
+        "opponent": "VfL Wolfsburg",
+        "is_home": true,
+        "win_probability": 0.276,
+        "draw_probability": 0.225,
+        "expected_points": 1.053,
+        "difficulty": 4,
+        "schedule_ep": 1.135
+      },
+      {
+        "matchday": 30,
+        "opponent": "1. FC Kaiserslautern",
+        "is_home": false,
+        "win_probability": 0.289,
+        "draw_probability": 0.26,
+        "expected_points": 1.126,
+        "difficulty": 4,
+        "schedule_ep": 1.205
+      },
+      {
+        "matchday": 31,
+        "opponent": "Karlsruher SC",
+        "is_home": true,
+        "win_probability": 0.478,
+        "draw_probability": 0.229,
+        "expected_points": 1.664,
+        "difficulty": 2,
+        "schedule_ep": 1.784
+      },
+      {
+        "matchday": 32,
+        "opponent": "Hannover 96",
+        "is_home": false,
+        "win_probability": 0.269,
+        "draw_probability": 0.242,
+        "expected_points": 1.05,
+        "difficulty": 4,
+        "schedule_ep": 1.127
+      },
+      {
+        "matchday": 33,
+        "opponent": "Energie Cottbus",
+        "is_home": true,
+        "win_probability": 0.446,
+        "draw_probability": 0.235,
+        "expected_points": 1.573,
+        "difficulty": 2,
+        "schedule_ep": 1.688
+      },
+      {
+        "matchday": 34,
+        "opponent": "VfL Bochum",
+        "is_home": false,
+        "win_probability": 0.307,
+        "draw_probability": 0.262,
+        "expected_points": 1.183,
+        "difficulty": 3,
+        "schedule_ep": 1.267
+      }
+    ],
     "SV Darmstadt 98": [
       {
         "matchday": 14,
@@ -13846,19 +13798,19 @@
         "matchday": 15,
         "opponent": "Hertha BSC",
         "is_home": false,
-        "win_probability": 0.254,
-        "draw_probability": 0.231,
-        "expected_points": 0.994,
+        "win_probability": 0.242,
+        "draw_probability": 0.227,
+        "expected_points": 0.955,
         "difficulty": 4,
-        "schedule_ep": 0.993
+        "schedule_ep": 0.954
       },
       {
         "matchday": 16,
         "opponent": "SpVgg Greuther Fürth",
         "is_home": true,
         "win_probability": 0.532,
-        "draw_probability": 0.213,
-        "expected_points": 1.809,
+        "draw_probability": 0.212,
+        "expected_points": 1.81,
         "difficulty": 2,
         "schedule_ep": 1.812
       },
@@ -13866,51 +13818,51 @@
         "matchday": 17,
         "opponent": "VfL Osnabrück",
         "is_home": false,
-        "win_probability": 0.382,
-        "draw_probability": 0.246,
-        "expected_points": 1.393,
+        "win_probability": 0.39,
+        "draw_probability": 0.25,
+        "expected_points": 1.42,
         "difficulty": 3,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.421
       },
       {
         "matchday": 18,
         "opponent": "Holstein Kiel",
         "is_home": false,
-        "win_probability": 0.38,
-        "draw_probability": 0.253,
-        "expected_points": 1.393,
+        "win_probability": 0.367,
+        "draw_probability": 0.252,
+        "expected_points": 1.353,
         "difficulty": 3,
-        "schedule_ep": 1.394
+        "schedule_ep": 1.354
       },
       {
         "matchday": 19,
         "opponent": "Dynamo Dresden",
         "is_home": true,
-        "win_probability": 0.441,
+        "win_probability": 0.437,
         "draw_probability": 0.228,
-        "expected_points": 1.551,
+        "expected_points": 1.538,
         "difficulty": 2,
-        "schedule_ep": 1.552
+        "schedule_ep": 1.539
       },
       {
         "matchday": 20,
         "opponent": "Hannover 96",
         "is_home": false,
-        "win_probability": 0.302,
-        "draw_probability": 0.232,
-        "expected_points": 1.137,
-        "difficulty": 3,
-        "schedule_ep": 1.137
+        "win_probability": 0.298,
+        "draw_probability": 0.233,
+        "expected_points": 1.127,
+        "difficulty": 4,
+        "schedule_ep": 1.127
       },
       {
         "matchday": 21,
         "opponent": "1. FC Kaiserslautern",
         "is_home": true,
-        "win_probability": 0.376,
-        "draw_probability": 0.253,
-        "expected_points": 1.38,
+        "win_probability": 0.389,
+        "draw_probability": 0.252,
+        "expected_points": 1.42,
         "difficulty": 3,
-        "schedule_ep": 1.38
+        "schedule_ep": 1.42
       },
       {
         "matchday": 22,
@@ -13946,21 +13898,21 @@
         "matchday": 25,
         "opponent": "Karlsruher SC",
         "is_home": true,
-        "win_probability": 0.509,
-        "draw_probability": 0.214,
-        "expected_points": 1.741,
+        "win_probability": 0.524,
+        "draw_probability": 0.211,
+        "expected_points": 1.782,
         "difficulty": 2,
-        "schedule_ep": 1.743
+        "schedule_ep": 1.784
       },
       {
         "matchday": 26,
         "opponent": "FC St. Pauli",
         "is_home": false,
-        "win_probability": 0.35,
+        "win_probability": 0.36,
         "draw_probability": 0.247,
-        "expected_points": 1.298,
+        "expected_points": 1.327,
         "difficulty": 3,
-        "schedule_ep": 1.299
+        "schedule_ep": 1.328
       },
       {
         "matchday": 27,
@@ -14016,11 +13968,11 @@
         "matchday": 32,
         "opponent": "Hertha BSC",
         "is_home": true,
-        "win_probability": 0.32,
-        "draw_probability": 0.243,
-        "expected_points": 1.204,
+        "win_probability": 0.307,
+        "draw_probability": 0.241,
+        "expected_points": 1.163,
         "difficulty": 3,
-        "schedule_ep": 1.204
+        "schedule_ep": 1.163
       },
       {
         "matchday": 33,
@@ -14036,11 +13988,11 @@
         "matchday": 34,
         "opponent": "VfL Osnabrück",
         "is_home": true,
-        "win_probability": 0.458,
-        "draw_probability": 0.241,
-        "expected_points": 1.616,
+        "win_probability": 0.465,
+        "draw_probability": 0.244,
+        "expected_points": 1.639,
         "difficulty": 2,
-        "schedule_ep": 1.618
+        "schedule_ep": 1.641
       }
     ]
   },
@@ -14050,10 +14002,10 @@
     },
     "1. FC Kaiserslautern": {
       "in_league_last_season": true,
-      "matches": 12,
-      "points_then": 20,
-      "gf_then": 20,
-      "ga_then": 14,
+      "matches": 13,
+      "points_then": 23,
+      "gf_then": 24,
+      "ga_then": 15,
       "final_position_last_season": 6,
       "final_points_last_season": 52
     },
@@ -14086,10 +14038,10 @@
     },
     "Dynamo Dresden": {
       "in_league_last_season": true,
-      "matches": 12,
-      "points_then": 7,
-      "gf_then": 16,
-      "ga_then": 24,
+      "matches": 13,
+      "points_then": 10,
+      "gf_then": 18,
+      "ga_then": 25,
       "final_position_last_season": 11,
       "final_points_last_season": 41
     },
@@ -14110,37 +14062,37 @@
     },
     "Hannover 96": {
       "in_league_last_season": true,
-      "matches": 12,
-      "points_then": 21,
-      "gf_then": 22,
+      "matches": 13,
+      "points_then": 24,
+      "gf_then": 24,
       "ga_then": 18,
       "final_position_last_season": 4,
       "final_points_last_season": 60
     },
     "Hertha BSC": {
       "in_league_last_season": true,
-      "matches": 12,
-      "points_then": 20,
-      "gf_then": 15,
+      "matches": 13,
+      "points_then": 23,
+      "gf_then": 16,
       "ga_then": 10,
       "final_position_last_season": 7,
       "final_points_last_season": 51
     },
     "Holstein Kiel": {
       "in_league_last_season": true,
-      "matches": 12,
+      "matches": 13,
       "points_then": 15,
-      "gf_then": 13,
-      "ga_then": 12,
+      "gf_then": 14,
+      "ga_then": 16,
       "final_position_last_season": 12,
       "final_points_last_season": 41
     },
     "Karlsruher SC": {
       "in_league_last_season": true,
-      "matches": 12,
+      "matches": 13,
       "points_then": 21,
-      "gf_then": 19,
-      "ga_then": 18,
+      "gf_then": 21,
+      "ga_then": 21,
       "final_position_last_season": 10,
       "final_points_last_season": 44
     },
@@ -14660,14 +14612,6 @@
     ],
     "1. FC Kaiserslautern": [
       {
-        "matchday": 8,
-        "opponent": "VfL Bochum",
-        "is_home": true,
-        "gf": 2,
-        "ga": 0,
-        "result": "W"
-      },
-      {
         "matchday": 9,
         "opponent": "1. FC Nürnberg",
         "is_home": false,
@@ -14698,6 +14642,14 @@
         "gf": 2,
         "ga": 2,
         "result": "D"
+      },
+      {
+        "matchday": 13,
+        "opponent": "Holstein Kiel",
+        "is_home": false,
+        "gf": 0,
+        "ga": 3,
+        "result": "L"
       }
     ],
     "1. FC Magdeburg": [
@@ -14828,14 +14780,6 @@
     ],
     "Dynamo Dresden": [
       {
-        "matchday": 8,
-        "opponent": "1. FC Magdeburg",
-        "is_home": true,
-        "gf": 2,
-        "ga": 0,
-        "result": "W"
-      },
-      {
         "matchday": 9,
         "opponent": "Holstein Kiel",
         "is_home": false,
@@ -14866,6 +14810,14 @@
         "gf": 2,
         "ga": 2,
         "result": "D"
+      },
+      {
+        "matchday": 13,
+        "opponent": "FC St. Pauli",
+        "is_home": true,
+        "gf": 2,
+        "ga": 1,
+        "result": "W"
       }
     ],
     "Eintracht Braunschweig": [
@@ -14954,14 +14906,6 @@
     ],
     "FC St. Pauli": [
       {
-        "matchday": 8,
-        "opponent": "Hannover 96",
-        "is_home": false,
-        "gf": 1,
-        "ga": 1,
-        "result": "D"
-      },
-      {
         "matchday": 9,
         "opponent": "SV Darmstadt 98",
         "is_home": false,
@@ -14992,17 +14936,17 @@
         "gf": 2,
         "ga": 0,
         "result": "W"
+      },
+      {
+        "matchday": 13,
+        "opponent": "Dynamo Dresden",
+        "is_home": false,
+        "gf": 1,
+        "ga": 2,
+        "result": "L"
       }
     ],
     "Hannover 96": [
-      {
-        "matchday": 8,
-        "opponent": "FC St. Pauli",
-        "is_home": true,
-        "gf": 1,
-        "ga": 1,
-        "result": "D"
-      },
       {
         "matchday": 9,
         "opponent": "Eintracht Braunschweig",
@@ -15034,17 +14978,17 @@
         "gf": 2,
         "ga": 1,
         "result": "W"
+      },
+      {
+        "matchday": 13,
+        "opponent": "VfL Osnabrück",
+        "is_home": false,
+        "gf": 1,
+        "ga": 0,
+        "result": "W"
       }
     ],
     "Hertha BSC": [
-      {
-        "matchday": 8,
-        "opponent": "Holstein Kiel",
-        "is_home": false,
-        "gf": 0,
-        "ga": 0,
-        "result": "D"
-      },
       {
         "matchday": 9,
         "opponent": "DSC Arminia Bielefeld",
@@ -15076,17 +15020,17 @@
         "gf": 4,
         "ga": 0,
         "result": "W"
+      },
+      {
+        "matchday": 13,
+        "opponent": "Karlsruher SC",
+        "is_home": true,
+        "gf": 4,
+        "ga": 0,
+        "result": "W"
       }
     ],
     "Holstein Kiel": [
-      {
-        "matchday": 8,
-        "opponent": "Hertha BSC",
-        "is_home": true,
-        "gf": 0,
-        "ga": 0,
-        "result": "D"
-      },
       {
         "matchday": 9,
         "opponent": "Dynamo Dresden",
@@ -15118,17 +15062,17 @@
         "gf": 0,
         "ga": 3,
         "result": "L"
+      },
+      {
+        "matchday": 13,
+        "opponent": "1. FC Kaiserslautern",
+        "is_home": true,
+        "gf": 3,
+        "ga": 0,
+        "result": "W"
       }
     ],
     "Karlsruher SC": [
-      {
-        "matchday": 8,
-        "opponent": "SV Darmstadt 98",
-        "is_home": true,
-        "gf": 4,
-        "ga": 0,
-        "result": "W"
-      },
       {
         "matchday": 9,
         "opponent": "1. FC Magdeburg",
@@ -15160,6 +15104,14 @@
         "gf": 0,
         "ga": 0,
         "result": "D"
+      },
+      {
+        "matchday": 13,
+        "opponent": "Hertha BSC",
+        "is_home": false,
+        "gf": 0,
+        "ga": 4,
+        "result": "L"
       }
     ],
     "SV Darmstadt 98": [
@@ -15290,14 +15242,6 @@
     ],
     "VfL Osnabrück": [
       {
-        "matchday": 8,
-        "opponent": "DSC Arminia Bielefeld",
-        "is_home": false,
-        "gf": 1,
-        "ga": 2,
-        "result": "L"
-      },
-      {
         "matchday": 9,
         "opponent": "SpVgg Greuther Fürth",
         "is_home": true,
@@ -15328,6 +15272,14 @@
         "gf": 0,
         "ga": 0,
         "result": "D"
+      },
+      {
+        "matchday": 13,
+        "opponent": "Hannover 96",
+        "is_home": true,
+        "gf": 0,
+        "ga": 1,
+        "result": "L"
       }
     ],
     "VfL Wolfsburg": [
@@ -26123,133 +26075,133 @@
       }
     },
     "2026/27": {
-      "league_avg": 1.491,
+      "league_avg": 1.487,
       "teams": {
         "VfL Bochum": {
           "games": 13,
           "gf": 13,
           "ga": 15,
-          "attack": 0.671,
-          "defense": 0.774
+          "attack": 0.673,
+          "defense": 0.776
         },
         "Hertha BSC": {
-          "games": 12,
-          "gf": 29,
+          "games": 13,
+          "gf": 33,
           "ga": 9,
-          "attack": 1.621,
-          "defense": 0.503
+          "attack": 1.707,
+          "defense": 0.466
         },
         "1. FC Heidenheim 1846": {
           "games": 13,
           "gf": 23,
           "ga": 24,
-          "attack": 1.187,
-          "defense": 1.238
+          "attack": 1.19,
+          "defense": 1.242
         },
         "VfL Osnabrück": {
-          "games": 12,
+          "games": 13,
           "gf": 14,
-          "ga": 18,
-          "attack": 0.783,
-          "defense": 1.006
+          "ga": 19,
+          "attack": 0.724,
+          "defense": 0.983
         },
         "SV Darmstadt 98": {
           "games": 13,
           "gf": 12,
           "ga": 24,
-          "attack": 0.619,
-          "defense": 1.238
+          "attack": 0.621,
+          "defense": 1.242
         },
         "Holstein Kiel": {
-          "games": 12,
-          "gf": 11,
+          "games": 13,
+          "gf": 14,
           "ga": 17,
-          "attack": 0.615,
-          "defense": 0.95
+          "attack": 0.724,
+          "defense": 0.88
         },
         "Karlsruher SC": {
-          "games": 12,
+          "games": 13,
           "gf": 15,
-          "ga": 24,
-          "attack": 0.838,
-          "defense": 1.341
+          "ga": 28,
+          "attack": 0.776,
+          "defense": 1.449
         },
         "DSC Arminia Bielefeld": {
           "games": 12,
           "gf": 19,
           "ga": 18,
-          "attack": 1.062,
-          "defense": 1.006
+          "attack": 1.065,
+          "defense": 1.009
         },
         "1. FC Magdeburg": {
           "games": 12,
           "gf": 27,
           "ga": 15,
-          "attack": 1.509,
-          "defense": 0.838
+          "attack": 1.513,
+          "defense": 0.841
         },
         "Eintracht Braunschweig": {
           "games": 12,
           "gf": 18,
           "ga": 19,
-          "attack": 1.006,
-          "defense": 1.062
+          "attack": 1.009,
+          "defense": 1.065
         },
         "VfL Wolfsburg": {
           "games": 12,
           "gf": 29,
           "ga": 16,
-          "attack": 1.621,
-          "defense": 0.894
+          "attack": 1.625,
+          "defense": 0.897
         },
         "1. FC Kaiserslautern": {
-          "games": 12,
+          "games": 13,
           "gf": 12,
-          "ga": 9,
-          "attack": 0.671,
-          "defense": 0.503
+          "ga": 12,
+          "attack": 0.621,
+          "defense": 0.621
         },
         "FC St. Pauli": {
-          "games": 12,
-          "gf": 15,
-          "ga": 16,
-          "attack": 0.838,
-          "defense": 0.894
+          "games": 13,
+          "gf": 16,
+          "ga": 18,
+          "attack": 0.828,
+          "defense": 0.931
         },
         "SpVgg Greuther Fürth": {
           "games": 12,
           "gf": 14,
           "ga": 21,
-          "attack": 0.783,
-          "defense": 1.174
+          "attack": 0.785,
+          "defense": 1.177
         },
         "1. FC Nürnberg": {
           "games": 13,
           "gf": 28,
           "ga": 18,
-          "attack": 1.445,
-          "defense": 0.929
+          "attack": 1.449,
+          "defense": 0.931
         },
         "Dynamo Dresden": {
-          "games": 12,
-          "gf": 17,
-          "ga": 22,
-          "attack": 0.95,
-          "defense": 1.23
+          "games": 13,
+          "gf": 19,
+          "ga": 23,
+          "attack": 0.983,
+          "defense": 1.19
         },
         "Energie Cottbus": {
           "games": 12,
           "gf": 18,
           "ga": 24,
-          "attack": 1.006,
-          "defense": 1.341
+          "attack": 1.009,
+          "defense": 1.345
         },
         "Hannover 96": {
-          "games": 12,
-          "gf": 14,
+          "games": 13,
+          "gf": 15,
           "ga": 19,
-          "attack": 0.783,
-          "defense": 1.062
+          "attack": 0.776,
+          "defense": 0.983
         }
       }
     }
