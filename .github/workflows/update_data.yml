@@ -5,11 +5,14 @@ name: Update Dashboard Data
 
 on:
   schedule:
-    # Runs every day at 04:00 UTC (06:00 Berlin time in winter, 06:00 summer too
-    # roughly — close enough that results from the previous evening's matches
-    # are always captured well before anyone checks the dashboard).
-    # Cron format: minute hour day month day-of-week
-    - cron: "0 4 * * *"
+    # GitHub starts scheduled runs late (often by hours) and sometimes skips one,
+    # most of all at the top of the hour. So: an odd minute, a daily run, and extra
+    # runs on match days so results show up the same evening.
+    # Times are UTC (Berlin is UTC+1 in winter, UTC+2 in summer).
+    # Cron format: minute hour day month day-of-week (0 = Sunday, 5 = Friday, 6 = Saturday)
+    - cron: "17 4 * * *"         # every day, early morning
+    - cron: "43 16 * * 6,0"      # Saturday and Sunday, after the afternoon games
+    - cron: "43 21 * * 5,6,0"    # Friday, Saturday and Sunday, after the evening games
 
   # This lets you also trigger it manually from the GitHub website whenever
   # you want to force a refresh, without waiting for the schedule.

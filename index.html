@@ -246,6 +246,13 @@
   .site-disclaimer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 11.5px; color: var(--text-muted); line-height: 1.6; max-width: 760px; }
 
 
+  /* ── LAST-UPDATED STAMP ── */
+  .update-stamp { font-size: 12.5px; line-height: 1.5; color: var(--text-muted); margin: -12px 0 20px; min-height: 19px; }
+  .update-stamp b { color: var(--text); font-weight: 600; }
+  .update-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #3fb950; margin-right: 7px; vertical-align: 0; }
+  .update-stamp.is-stale .update-dot { background: #D29922; }
+  .update-stamp.is-stale .stale-note { color: #D29922; }
+
   ::-webkit-scrollbar { height: 8px; width: 8px; }
   ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
 
@@ -315,6 +322,8 @@
 </div>
 
 <div class="wrap">
+
+  <div class="update-stamp" id="updateStamp" role="status"></div>
 
   <!-- ══════════════ OVERVIEW PAGE ══════════════ -->
   <div class="page active" id="page-overview">
@@ -595,7 +604,8 @@ const DIFF_COLORS = { 1: '#2E7D46', 2: '#6FA85C', 3: '#6B7280', 4: '#C2564B', 5:
 const DIFF_LABELS = { 1: 'Very easy', 2: 'Easy', 3: 'Even', 4: 'Hard', 5: 'Very hard' };
 
 async function loadData() {
-  const res = await fetch('data/dashboard_data.json', { cache: 'no-store' });
+  // no-store skips the browser's copy; the changing ?t= skips GitHub Pages' 10-minute server copy.
+  const res = await fetch('data/dashboard_data.json?t=' + Date.now(), { cache: 'no-store' });
   if (!res.ok) throw new Error('Could not load dashboard data');
   return res.json();
 }
@@ -937,6 +947,24 @@ function renderFixturesPage() {
 window.addEventListener('resize', () => {
   if (document.getElementById('page-fixtures') && document.getElementById('page-fixtures').classList.contains('active')) renderFixturesPage();
 });
+
+/* "Last updated" stamp at the top of every tab. The data refreshes at least daily, so a file
+   older than 48 hours means the automatic update has probably stopped: say so. */
+const STALE_HOURS = 48;
+function renderUpdateStamp() {
+  const data = state.data;
+  const generated = new Date(data.generated_at);
+  const when = generated.toLocaleString('en-GB', { timeZone: 'Europe/Berlin', day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+  const mds = (data.history || []).map(h => h.matchday);
+  const md = mds.length ? Math.max(...mds) : data.games_played_max;
+  const hours = (Date.now() - generated.getTime()) / 36e5;
+  const stale = hours > STALE_HOURS;
+  const el = document.getElementById('updateStamp');
+  el.classList.toggle('is-stale', stale);
+  el.innerHTML = `<span class="update-dot" aria-hidden="true"></span>` +
+    `<span>Updated <b>${esc(when)}</b> (Berlin time) · after matchday <b>${md}</b> of 34</span>` +
+    (stale ? ` <span class="stale-note">· not refreshed for ${Math.floor(hours / 24)} days, the automatic update may have stopped</span>` : '');
+}
 
 function renderFooter() {
   const data = state.data;
@@ -1640,6 +1668,7 @@ function renderAll() {
     populateSeasonTabs(state.data);
     renderAll();
     renderFooter();
+    renderUpdateStamp();
   } catch (e) {
     document.querySelector('.wrap').innerHTML =
       '<p style="color:#F85149; padding: 40px 0;">Could not load dashboard data. Check that data/dashboard_data.json exists in this repository.</p>';
